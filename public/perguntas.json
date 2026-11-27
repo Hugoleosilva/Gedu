@@ -1,0 +1,1935 @@
+{
+  "temas": {
+    "1": "Matemática Divertida",
+    "2": "Português & Leitura",
+    "3": "Ciências & Natureza",
+    "4": "Mundo & Sociedade",
+    "5": "Inglês Kids",
+    "6": "Bandeiras & Países",
+    "7": "Curiosidades & Lógica"
+  },
+  "perguntas": [
+    {
+      "id": 101,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Quanto é 7 + 5?",
+      "opcoes": { "A": "11", "B": "12", "C": "13", "D": "14" },
+      "correta": "B",
+      "explicacao": "Se temos 7 e contamos mais 5 nos dedos, chegamos direitinho ao 12!"
+    },
+    {
+      "id": 102,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Quanto é 15 - 6?",
+      "opcoes": { "A": "8", "B": "10", "C": "9", "D": "7" },
+      "correta": "C",
+      "explicacao": "Tirando 6 de 15, sobram 9! Dá para conferir: 9 + 6 = 15."
+    },
+    {
+      "id": 103,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Quantas unidades formam 1 dezena?",
+      "opcoes": { "A": "5 unidades", "B": "10 unidades", "C": "20 unidades", "D": "100 unidades" },
+      "correta": "B",
+      "explicacao": "Dezena vem de DEZ! Toda vez que juntamos 10 unidades, formamos 1 dezena."
+    },
+    {
+      "id": 104,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Qual é o dobro de 6?",
+      "opcoes": { "A": "8", "B": "10", "C": "12", "D": "14" },
+      "correta": "C",
+      "explicacao": "O dobro é somar o número com ele mesmo: 6 + 6 = 12!"
+    },
+    {
+      "id": 105,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Qual forma geométrica tem 3 lados e 3 pontinhas?",
+      "opcoes": { "A": "Quadrado", "B": "Círculo", "C": "Triângulo", "D": "Retângulo" },
+      "correta": "C",
+      "explicacao": "O triângulo tem esse nome porque 'tri' quer dizer três: 3 lados e 3 vértices!"
+    },
+    {
+      "id": 106,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Lucas tinha 9 figurinhas e ganhou mais 8. Com quantas ficou?",
+      "opcoes": { "A": "16", "B": "17", "C": "18", "D": "15" },
+      "correta": "B",
+      "explicacao": "9 + 8 = 17 figurinhas! Uma dica legal: 9 + 1 = 10, e 10 + 7 = 17."
+    },
+    {
+      "id": 107,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Qual é a metade de 10?",
+      "opcoes": { "A": "4", "B": "6", "C": "5", "D": "2" },
+      "correta": "C",
+      "explicacao": "Dividindo 10 igualmente em 2 partes, cada parte fica com 5!"
+    },
+    {
+      "id": 108,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Se você tem uma nota de R$ 10 e outra de R$ 5, quanto dinheiro você tem?",
+      "opcoes": { "A": "R$ 12", "B": "R$ 15", "C": "R$ 20", "D": "R$ 14" },
+      "correta": "B",
+      "explicacao": "10 reais mais 5 reais dá 15 reais!"
+    },
+    {
+      "id": 109,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "No número 34, quantas dezenas existem?",
+      "opcoes": { "A": "3 dezenas", "B": "4 dezenas", "C": "7 dezenas", "D": "34 dezenas" },
+      "correta": "A",
+      "explicacao": "O número 34 é formado por 3 dezenas (30) e 4 unidades (4)."
+    },
+    {
+      "id": 110,
+      "tema": 1,
+      "nivel": "estrela1",
+      "pergunta": "Qual forma geométrica NÃO tem nenhum lado reto nem pontinha?",
+      "opcoes": { "A": "Quadrado", "B": "Triângulo", "C": "Círculo", "D": "Retângulo" },
+      "correta": "C",
+      "explicacao": "O círculo é todinho redondinho, igual a uma roda ou uma moeda!"
+    },
+    {
+      "id": 111,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quanto é 25 + 14?",
+      "opcoes": { "A": "38", "B": "39", "C": "40", "D": "37" },
+      "correta": "B",
+      "explicacao": "Somamos as dezenas (20 + 10 = 30) e as unidades (5 + 4 = 9): 30 + 9 = 39!"
+    },
+    {
+      "id": 112,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quanto é 3 × 4 na tabuada?",
+      "opcoes": { "A": "7", "B": "10", "C": "12", "D": "16" },
+      "correta": "C",
+      "explicacao": "3 × 4 é o mesmo que somar 4 três vezes: 4 + 4 + 4 = 12!"
+    },
+    {
+      "id": 113,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quanto é 5 × 5?",
+      "opcoes": { "A": "20", "B": "25", "C": "30", "D": "15" },
+      "correta": "B",
+      "explicacao": "Contando de 5 em 5 cinco vezes (5, 10, 15, 20, 25), chegamos em 25!"
+    },
+    {
+      "id": 114,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quanto é 40 - 15?",
+      "opcoes": { "A": "20", "B": "25", "C": "35", "D": "15" },
+      "correta": "B",
+      "explicacao": "De 40 tiramos 10 (fica 30) e depois tiramos 5 (fica 25)!"
+    },
+    {
+      "id": 115,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quando o ponteiro pequeno do relógio está no 3 e o grande no 12, que horas são?",
+      "opcoes": { "A": "12 horas", "B": "3 horas", "C": "6 horas", "D": "3 e meia" },
+      "correta": "B",
+      "explicacao": "O ponteiro pequeno marca a hora (3) e o grande no 12 indica hora exata: 3 horas!"
+    },
+    {
+      "id": 116,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Qual é a metade de 18?",
+      "opcoes": { "A": "8", "B": "9", "C": "10", "D": "7" },
+      "correta": "B",
+      "explicacao": "A metade de 18 é 9, porque 9 + 9 = 18!"
+    },
+    {
+      "id": 117,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Um brinquedo custa R$ 14 e você pagou com uma nota de R$ 20. Qual é o troco?",
+      "opcoes": { "A": "R$ 5", "B": "R$ 6", "C": "R$ 7", "D": "R$ 4" },
+      "correta": "B",
+      "explicacao": "20 - 14 = 6 reais de troco! Dá para conferir: 14 + 6 = 20."
+    },
+    {
+      "id": 118,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quanto é 2 × 9?",
+      "opcoes": { "A": "16", "B": "18", "C": "20", "D": "14" },
+      "correta": "B",
+      "explicacao": "Multiplicar por 2 é achar o dobro: 9 + 9 = 18!"
+    },
+    {
+      "id": 119,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Quantos minutos tem 1 hora completa?",
+      "opcoes": { "A": "30 minutos", "B": "50 minutos", "C": "60 minutos", "D": "100 minutos" },
+      "correta": "C",
+      "explicacao": "O ponteiro grande dá uma volta inteira de 60 minutos para completar 1 hora!"
+    },
+    {
+      "id": 120,
+      "tema": 1,
+      "nivel": "estrela2",
+      "pergunta": "Qual número tem 5 dezenas e 8 unidades?",
+      "opcoes": { "A": "85", "B": "58", "C": "508", "D": "13" },
+      "correta": "B",
+      "explicacao": "5 dezenas valem 50, e com mais 8 unidades formamos o número 58!"
+    },
+    {
+      "id": 121,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quanto é 48 + 36?",
+      "opcoes": { "A": "74", "B": "84", "C": "82", "D": "76" },
+      "correta": "B",
+      "explicacao": "40 + 30 = 70 e 8 + 6 = 14; juntando 70 + 14 chegamos em 84!"
+    },
+    {
+      "id": 122,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quanto é 4 × 7?",
+      "opcoes": { "A": "24", "B": "28", "C": "32", "D": "21" },
+      "correta": "B",
+      "explicacao": "4 × 7 é o dobro de 2 × 7 (14): 14 + 14 = 28!"
+    },
+    {
+      "id": 123,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quanto é 100 - 37?",
+      "opcoes": { "A": "63", "B": "67", "C": "73", "D": "53" },
+      "correta": "A",
+      "explicacao": "De 100 tiramos 30 (fica 70) e tiramos 7 (fica 63)! Confira: 63 + 37 = 100."
+    },
+    {
+      "id": 124,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Em uma caixa há 4 pacotes com 6 lápis em cada. Quantos lápis há no total?",
+      "opcoes": { "A": "20 lápis", "B": "22 lápis", "C": "24 lápis", "D": "18 lápis" },
+      "correta": "C",
+      "explicacao": "4 × 6 = 24 lápis no total (6 + 6 + 6 + 6 = 24)!"
+    },
+    {
+      "id": 125,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quanto é o dobro de 25?",
+      "opcoes": { "A": "40", "B": "45", "C": "50", "D": "55" },
+      "correta": "C",
+      "explicacao": "25 + 25 = 50! Assim como duas moedas de 25 centavos formam 50 centavos."
+    },
+    {
+      "id": 126,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quantos lados tem um hexágono (como a casinha das abelhas)?",
+      "opcoes": { "A": "5 lados", "B": "6 lados", "C": "7 lados", "D": "8 lados" },
+      "correta": "B",
+      "explicacao": "Hexa significa seis! O hexágono tem 6 lados iguaizinhos nas colmeias."
+    },
+    {
+      "id": 127,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Se um filme começa às 15h e dura 1 hora e meia, que horas ele termina?",
+      "opcoes": { "A": "16h00", "B": "16h30", "C": "17h00", "D": "15h30" },
+      "correta": "B",
+      "explicacao": "15h + 1 hora = 16h, mais meia hora (30 minutos) = 16h30!"
+    },
+    {
+      "id": 128,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quanto é 5 × 9?",
+      "opcoes": { "A": "40", "B": "45", "C": "50", "D": "35" },
+      "correta": "B",
+      "explicacao": "5 × 10 é 50, então 5 × 9 é um 5 a menos: 45!"
+    },
+    {
+      "id": 129,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Ana dividiu 18 balas igualmente entre 3 amigos. Quantas balas cada um ganhou?",
+      "opcoes": { "A": "5 balas", "B": "6 balas", "C": "7 balas", "D": "4 balas" },
+      "correta": "B",
+      "explicacao": "18 dividido por 3 dá 6 balas para cada amigo, porque 3 × 6 = 18!"
+    },
+    {
+      "id": 130,
+      "tema": 1,
+      "nivel": "estrela3",
+      "pergunta": "Quantas centenas existem no número 400?",
+      "opcoes": { "A": "4 centenas", "B": "40 centenas", "C": "400 centenas", "D": "2 centenas" },
+      "correta": "A",
+      "explicacao": "Cada centena vale 100, então 400 tem exatamente 4 centenas!"
+    },
+
+    {
+      "id": 201,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Quais são as 5 vogais do nosso alfabeto?",
+      "opcoes": { "A": "A, B, C, D, E", "B": "A, E, I, O, U", "C": "B, C, D, F, G", "D": "A, E, I, S, T" },
+      "correta": "B",
+      "explicacao": "A, E, I, O, U são as 5 vogais! Todas as outras letras são consoantes."
+    },
+    {
+      "id": 202,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Quantas sílabas tem a palavra BA-NA-NA?",
+      "opcoes": { "A": "2 sílabas", "B": "3 sílabas", "C": "4 sílabas", "D": "6 sílabas" },
+      "correta": "B",
+      "explicacao": "Batendo palmas: BA - NA - NA! São 3 pedacinhos (sílabas)."
+    },
+    {
+      "id": 203,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual palavra rima com GATO?",
+      "opcoes": { "A": "CASA", "B": "PATO", "C": "BOLA", "D": "SOL" },
+      "correta": "B",
+      "explicacao": "GATO e PATO terminam com o mesmo som '-ato', por isso rimam!"
+    },
+    {
+      "id": 204,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual é o contrário (antônimo) de GRANDE?",
+      "opcoes": { "A": "ENORME", "B": "ALTO", "C": "PEQUENO", "D": "LARGO" },
+      "correta": "C",
+      "explicacao": "Antônimo é a palavra que significa o oposto: o contrário de grande é pequeno!"
+    },
+    {
+      "id": 205,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual é o plural da palavra BOLA?",
+      "opcoes": { "A": "BOLAS", "B": "BOLÃO", "C": "BOLINHA", "D": "BOLEIRO" },
+      "correta": "A",
+      "explicacao": "Quando temos mais de uma bola, colocamos o S no final: BOLAS!"
+    },
+    {
+      "id": 206,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual destas palavras começa com uma CONSOANTE?",
+      "opcoes": { "A": "AMIGO", "B": "ELEFANTE", "C": "CASA", "D": "URSO" },
+      "correta": "C",
+      "explicacao": "A letra C é uma consoante! A, E e U são vogais."
+    },
+    {
+      "id": 207,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual palavra tem o mesmo sentido (sinônimo) de FELIZ?",
+      "opcoes": { "A": "TRISTE", "B": "ALEGRE", "C": "BRAVO", "D": "CANSADO" },
+      "correta": "B",
+      "explicacao": "Sinônimos são palavras diferentes com sentido parecido, como feliz e alegre!"
+    },
+    {
+      "id": 208,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Quantas sílabas tem a palavra SOL?",
+      "opcoes": { "A": "1 sílaba", "B": "2 sílabas", "C": "3 sílabas", "D": "4 sílabas" },
+      "correta": "A",
+      "explicacao": "Falamos SOL de uma vez só! Palavras assim têm apenas 1 sílaba."
+    },
+    {
+      "id": 209,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual palavra rima com CORAÇÃO?",
+      "opcoes": { "A": "BALÃO", "B": "LIVRO", "C": "NUVEM", "D": "PEIXE" },
+      "correta": "A",
+      "explicacao": "CORAÇÃO e BALÃO terminam com o som '-ão', fazendo uma rima perfeita!"
+    },
+    {
+      "id": 210,
+      "tema": 2,
+      "nivel": "estrela1",
+      "pergunta": "Qual sinal de pontuação usamos no final de uma pergunta?",
+      "opcoes": { "A": "Ponto final (.)", "B": "Ponto de interrogação (?)", "C": "Vírgula (,)", "D": "Travessão (—)" },
+      "correta": "B",
+      "explicacao": "O ponto de interrogação (?) sempre aparece no final das perguntas!"
+    },
+    {
+      "id": 211,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Antes das letras P e B, qual letra devemos usar: M ou N?",
+      "opcoes": { "A": "Sempre N", "B": "Sempre M", "C": "Tanto faz", "D": "Letra L" },
+      "correta": "B",
+      "explicacao": "Regra de ouro: antes de P e B só se usa M! Exemplo: BOMBA e CAMPO."
+    },
+    {
+      "id": 212,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual palavra está escrita CORRETAMENTE?",
+      "opcoes": { "A": "CARO (automóvel)", "B": "CARRO", "C": "CÁRO", "D": "CAHO" },
+      "correta": "B",
+      "explicacao": "Entre vogais, usamos RR para fazer o som forte de CARRO!"
+    },
+    {
+      "id": 213,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual palavra está escrita CORRETAMENTE com M antes de P ou B?",
+      "opcoes": { "A": "TANBOR", "B": "TAMBOR", "C": "CANPO", "D": "PONBA" },
+      "correta": "B",
+      "explicacao": "TAMBOR se escreve com M porque vem logo antes da letra B!"
+    },
+    {
+      "id": 214,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual destas palavras usa o encontro LH?",
+      "opcoes": { "A": "GALINHA", "B": "CHUVA", "C": "COELHO", "D": "CARRO" },
+      "correta": "C",
+      "explicacao": "CO-E-LHO usa LH! Galinha usa NH e chuva usa CH."
+    },
+    {
+      "id": 215,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual é a forma CORRETA de escrever o nome do bichinho que voa e canta?",
+      "opcoes": { "A": "PÁSARO", "B": "PÁSSARO", "C": "PAZARO", "D": "PASSÁRO" },
+      "correta": "B",
+      "explicacao": "Entre vogais, usamos SS para ter o som de 's' forte em PÁSSARO!"
+    },
+    {
+      "id": 216,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual é o plural da palavra BALÃO?",
+      "opcoes": { "A": "BALÃOS", "B": "BALÕES", "C": "BALÃOES", "D": "BALÃES" },
+      "correta": "B",
+      "explicacao": "Um balão, vários BALÕES!"
+    },
+    {
+      "id": 217,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Como separamos corretamente as sílabas da palavra BORBOLETA?",
+      "opcoes": { "A": "BO-RBO-LE-TA", "B": "BOR-BO-LE-TA", "C": "BORB-O-LE-TA", "D": "BOR-BOL-E-TA" },
+      "correta": "B",
+      "explicacao": "BOR-BO-LE-TA tem 4 sílabas bem clarinhas!"
+    },
+    {
+      "id": 218,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual palavra usa NH no meio?",
+      "opcoes": { "A": "FOLHA", "B": "CHAPÉU", "C": "PASSARINHO", "D": "ABELHA" },
+      "correta": "C",
+      "explicacao": "PASSARI-NHO usa o sonzinho carinhoso do NH!"
+    },
+    {
+      "id": 219,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Leia: 'O cachorro correu atrás da bola azul.' Qual era a cor da bola?",
+      "opcoes": { "A": "Verde", "B": "Azul", "C": "Amarela", "D": "Vermelha" },
+      "correta": "B",
+      "explicacao": "A frase diz direitinho: a bola era AZUL!"
+    },
+    {
+      "id": 220,
+      "tema": 2,
+      "nivel": "estrela2",
+      "pergunta": "Qual é o antônimo (contrário) de RÁPIDO?",
+      "opcoes": { "A": "VELOZ", "B": "LENTO", "C": "FORTE", "D": "ALTO" },
+      "correta": "B",
+      "explicacao": "O contrário de rápido é lento (devagar), como a tartaruga!"
+    },
+    {
+      "id": 221,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Como se separam as sílabas de palavras com RR, como CARRO?",
+      "opcoes": { "A": "CA-RRO", "B": "CAR-RO", "C": "CARR-O", "D": "Não separa" },
+      "correta": "B",
+      "explicacao": "Na separação de sílabas, o RR (e o SS) nunca ficam juntos: CAR-RO!"
+    },
+    {
+      "id": 222,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual frase usa o ponto de exclamação (!) do jeito certo?",
+      "opcoes": { "A": "Que gol lindo!", "B": "Qual é o seu nome!", "C": "Onde está meu caderno!", "D": "Quantos anos você tem!" },
+      "correta": "A",
+      "explicacao": "Usamos o ponto de exclamação (!) para mostrar emoção, alegria ou surpresa!"
+    },
+    {
+      "id": 223,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual destas palavras é um SUBSTANTIVO PRÓPRIO (nome de pessoa ou lugar) e precisa de letra maiúscula?",
+      "opcoes": { "A": "caderno", "B": "Brasil", "C": "árvore", "D": "menino" },
+      "correta": "B",
+      "explicacao": "Nomes de países, cidades e pessoas sempre começam com letra maiúscula: Brasil!"
+    },
+    {
+      "id": 224,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Na frase 'A menina inteligente leu o livro', qual palavra é uma característica (adjetivo)?",
+      "opcoes": { "A": "menina", "B": "inteligente", "C": "livro", "D": "leu" },
+      "correta": "B",
+      "explicacao": "'Inteligente' é um adjetivo porque conta como a menina é!"
+    },
+    {
+      "id": 225,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual destas palavras tem 4 sílabas (polissílaba)?",
+      "opcoes": { "A": "ESCOLA", "B": "CHOCOLATE", "C": "JANELA", "D": "PIPOCA" },
+      "correta": "B",
+      "explicacao": "CHO-CO-LA-TE tem 4 sílabas! Escola, janela e pipoca têm 3."
+    },
+    {
+      "id": 226,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual palavra está escrita CORRETAMENTE?",
+      "opcoes": { "A": "CACHORRO", "B": "CAXORRO", "C": "CACHORO", "D": "CASORRO" },
+      "correta": "A",
+      "explicacao": "CACHORRO se escreve com CH e dois Rs (RR)!"
+    },
+    {
+      "id": 227,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Leia: 'Pedro guardou o guarda-chuva porque o sol apareceu.' Por que ele guardou o guarda-chuva?",
+      "opcoes": { "A": "Porque quebrou", "B": "Porque parou de chover e o sol saiu", "C": "Porque ficou de noite", "D": "Porque ventou" },
+      "correta": "B",
+      "explicacao": "Quando o sol apareceu, ele não precisava mais do guarda-chuva!"
+    },
+    {
+      "id": 228,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual é o plural da palavra ANEL?",
+      "opcoes": { "A": "ANELS", "B": "ANÉIS", "C": "ANELES", "D": "ANÉUS" },
+      "correta": "B",
+      "explicacao": "Palavras terminadas em -EL fazem plural em -ÉIS: anel -> anéis, papel -> papéis!"
+    },
+    {
+      "id": 229,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual palavra indica uma AÇÃO (verbo) na frase 'O passarinho cantou cedo'?",
+      "opcoes": { "A": "passarinho", "B": "cantou", "C": "cedo", "D": "O" },
+      "correta": "B",
+      "explicacao": "'Cantou' é o verbo, pois mostra a ação que o passarinho fez!"
+    },
+    {
+      "id": 230,
+      "tema": 2,
+      "nivel": "estrela3",
+      "pergunta": "Qual dupla de palavras são SINÔNIMOS (têm sentido parecido)?",
+      "opcoes": { "A": "Quente e Frio", "B": "Bonito e Lindo", "C": "Dia e Noite", "D": "Cheio e Vazio" },
+      "correta": "B",
+      "explicacao": "Bonito e lindo querem dizer a mesma coisa! As outras duplas são contrários."
+    },
+
+    {
+      "id": 301,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual parte do corpo usamos para enxergar as cores e formas?",
+      "opcoes": { "A": "Orelhas", "B": "Olhos", "C": "Nariz", "D": "Mãos" },
+      "correta": "B",
+      "explicacao": "Os olhos são os órgãos da visão, um dos nossos 5 sentidos!"
+    },
+    {
+      "id": 302,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual parte da planta fica debaixo da terra e puxa água?",
+      "opcoes": { "A": "Flor", "B": "Folha", "C": "Raiz", "D": "Fruto" },
+      "correta": "C",
+      "explicacao": "A raiz segura a planta no chão e funciona como um canudinho que puxa água!"
+    },
+    {
+      "id": 303,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual destes animais é uma AVE (tem penas e bico)?",
+      "opcoes": { "A": "Cachorro", "B": "Tucano", "C": "Sapo", "D": "Peixe" },
+      "correta": "B",
+      "explicacao": "O tucano é uma ave linda da floresta brasileira, cheia de penas e com bico colorido!"
+    },
+    {
+      "id": 304,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "O que devemos fazer com os dentes depois das refeições?",
+      "opcoes": { "A": "Escovar bem os dentes", "B": "Comer mais doce", "C": "Não fazer nada", "D": "Dormir sem escovar" },
+      "correta": "A",
+      "explicacao": "Escovar os dentes limpa os restinhos de comida e protege contra as cáries!"
+    },
+    {
+      "id": 305,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual astro ilumina e aquece a Terra durante o dia?",
+      "opcoes": { "A": "A Lua", "B": "O Sol", "C": "Marte", "D": "Saturno" },
+      "correta": "B",
+      "explicacao": "O Sol é a nossa estrela! Sem a luz e o calor dele não existiria vida na Terra."
+    },
+    {
+      "id": 306,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual sentido usamos para sentir o cheiro de um bolo quentinho?",
+      "opcoes": { "A": "Olfato (nariz)", "B": "Audição (ouvidos)", "C": "Visão (olhos)", "D": "Tato (pele)" },
+      "correta": "A",
+      "explicacao": "O olfato é o sentido do nariz que sente todos os cheiros!"
+    },
+    {
+      "id": 307,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual destes alimentos é mais saudável para o lanche de todo dia?",
+      "opcoes": { "A": "Maçã e banana", "B": "Bala e pirulito", "C": "Refrigerante", "D": "Salgadinho frito" },
+      "correta": "A",
+      "explicacao": "As frutas têm vitaminas que dão energia e deixam o nosso corpo bem forte!"
+    },
+    {
+      "id": 308,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Onde vivem os peixes e as baleias?",
+      "opcoes": { "A": "Na água", "B": "Nas nuvens", "C": "No deserto seco", "D": "No topo das árvores" },
+      "correta": "A",
+      "explicacao": "Peixes e baleias são animais aquáticos porque vivem na água!"
+    },
+    {
+      "id": 309,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual animal nasce de ovos?",
+      "opcoes": { "A": "Gato", "B": "Galinha", "C": "Vaca", "D": "Cachorro" },
+      "correta": "B",
+      "explicacao": "A galinha bota ovos! Animais que nascem de ovos são chamados de ovíparos."
+    },
+    {
+      "id": 310,
+      "tema": 3,
+      "nivel": "estrela1",
+      "pergunta": "Qual é o nome do planeta onde nós moramos?",
+      "opcoes": { "A": "Marte", "B": "Terra", "C": "Júpiter", "D": "Vênus" },
+      "correta": "B",
+      "explicacao": "Nosso lar no espaço é o planeta Terra, também chamado de Planeta Azul!"
+    },
+    {
+      "id": 311,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual destes animais é um MAMÍFERO (mama leite quando filhote)?",
+      "opcoes": { "A": "Baleia", "B": "Jacaré", "C": "Tubarão", "D": "Papagaio" },
+      "correta": "A",
+      "explicacao": "Apesar de viver no mar, a baleia é um mamífero e amamenta seus filhotes!"
+    },
+    {
+      "id": 312,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual planeta do Sistema Solar é famoso pelos seus grandes anéis brilhantes?",
+      "opcoes": { "A": "Marte", "B": "Saturno", "C": "Mercúrio", "D": "Terra" },
+      "correta": "B",
+      "explicacao": "Saturno tem anéis gigantes feitos de gelo e poeira espacial!"
+    },
+    {
+      "id": 313,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Por que existem o dia e a noite na Terra?",
+      "opcoes": { "A": "Porque o Sol apaga à noite", "B": "Porque a Terra gira em torno de si mesma", "C": "Porque a Lua cobre o Sol todo dia", "D": "Porque as nuvens escondem o Sol" },
+      "correta": "B",
+      "explicacao": "A Terra gira como um pião! O lado virado para o Sol é dia e o outro lado é noite."
+    },
+    {
+      "id": 314,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual sentido usamos para sentir o sabor doce ou salgado dos alimentos?",
+      "opcoes": { "A": "Paladar", "B": "Tato", "C": "Olfato", "D": "Audição" },
+      "correta": "A",
+      "explicacao": "O paladar fica na nossa língua e sente os sabores doce, salgado, azedo e amargo!"
+    },
+    {
+      "id": 315,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual é o maior planeta do Sistema Solar?",
+      "opcoes": { "A": "Terra", "B": "Marte", "C": "Júpiter", "D": "Vênus" },
+      "correta": "C",
+      "explicacao": "Júpiter é um gigante gasoso — caberiam mais de mil Terras dentro dele!"
+    },
+    {
+      "id": 316,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual parte da planta geralmente guarda as sementes para nascerem novas plantas?",
+      "opcoes": { "A": "Fruto", "B": "Raiz", "C": "Caule", "D": "Espinho" },
+      "correta": "A",
+      "explicacao": "O fruto, como a maçã ou a laranja, protege as sementes dentro dele!"
+    },
+    {
+      "id": 317,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual planeta é conhecido como o 'Planeta Vermelho'?",
+      "opcoes": { "A": "Netuno", "B": "Marte", "C": "Mercúrio", "D": "Urano" },
+      "correta": "B",
+      "explicacao": "Marte tem o solo avermelhado por causa do ferro enferrujado na sua superfície!"
+    },
+    {
+      "id": 318,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Quando a água ferve e vira fumacinha (vapor), em que estado ela fica?",
+      "opcoes": { "A": "Sólido", "B": "Líquido", "C": "Gasoso", "D": "Congelado" },
+      "correta": "C",
+      "explicacao": "Gelo é sólido, água da torneira é líquida e o vapor é gasoso!"
+    },
+    {
+      "id": 319,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Como devemos economizar água ao escovar os dentes?",
+      "opcoes": { "A": "Deixar a torneira aberta o tempo todo", "B": "Fechar a torneira enquanto escova", "C": "Usar mangueira", "D": "Não usar água" },
+      "correta": "B",
+      "explicacao": "Fechar a torneira enquanto escovamos os dentes economiza muitos litros de água!"
+    },
+    {
+      "id": 320,
+      "tema": 3,
+      "nivel": "estrela2",
+      "pergunta": "Qual inseto produz o mel e ajuda as flores a dar frutos?",
+      "opcoes": { "A": "Formiga", "B": "Abelha", "C": "Mosquito", "D": "Barata" },
+      "correta": "B",
+      "explicacao": "As abelhas levam o pólen de flor em flor e fazem um mel delicioso!"
+    },
+    {
+      "id": 321,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Como se chama o processo em que as plantas usam luz do Sol para produzir seu próprio alimento?",
+      "opcoes": { "A": "Respiração", "B": "Fotossíntese", "C": "Evaporação", "D": "Digestão" },
+      "correta": "B",
+      "explicacao": "Na fotossíntese, as folhas usam luz do Sol, água e ar para fabricar alimento e oxigênio!"
+    },
+    {
+      "id": 322,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Qual é o planeta mais próximo do Sol?",
+      "opcoes": { "A": "Vênus", "B": "Mercúrio", "C": "Terra", "D": "Marte" },
+      "correta": "B",
+      "explicacao": "Mercúrio é o primeiro planeta da fila, bem pertinho do Sol!"
+    },
+    {
+      "id": 323,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Qual órgão do nosso corpo bombeia o sangue para todas as partes?",
+      "opcoes": { "A": "Pulmão", "B": "Coração", "C": "Estômago", "D": "Cérebro" },
+      "correta": "B",
+      "explicacao": "O coração bate sem parar como uma bombazinha levando sangue pelo corpo inteiro!"
+    },
+    {
+      "id": 324,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Os sapos nascem na água como girinos e depois vivem na terra. Que grupo de animais eles são?",
+      "opcoes": { "A": "Répteis", "B": "Anfíbios", "C": "Mamíferos", "D": "Aves" },
+      "correta": "B",
+      "explicacao": "Anfíbios têm 'duas vidas': começam na água e depois podem viver também na terra!"
+    },
+    {
+      "id": 325,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Qual é o satélite natural que gira em volta do planeta Terra?",
+      "opcoes": { "A": "Sol", "B": "Lua", "C": "Cometa", "D": "Marte" },
+      "correta": "B",
+      "explicacao": "A Lua gira ao redor da Terra e muda de aparência nas suas fases!"
+    },
+    {
+      "id": 326,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Na coleta seletiva, qual é a cor da lixeira para jogar PAPEL?",
+      "opcoes": { "A": "Azul", "B": "Vermelha", "C": "Verde", "D": "Amarela" },
+      "correta": "A",
+      "explicacao": "Azul é papel, vermelho é plástico, verde é vidro e amarelo é metal!"
+    },
+    {
+      "id": 327,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Qual animal é um RÉPTIL, com escamas ou casco e sangue frio?",
+      "opcoes": { "A": "Tartaruga", "B": "Golfinho", "C": "Coruja", "D": "Canguru" },
+      "correta": "A",
+      "explicacao": "Tartarugas, cobras, lagartos e jacarés são répteis!"
+    },
+    {
+      "id": 328,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Qual órgão usamos para respirar e encher o peito de ar?",
+      "opcoes": { "A": "Pulmões", "B": "Rins", "C": "Fígado", "D": "Estômago" },
+      "correta": "A",
+      "explicacao": "Os pulmões enchem de ar como dois balõezinhos toda vez que respiramos!"
+    },
+    {
+      "id": 329,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "Quantos planetas existem hoje no nosso Sistema Solar?",
+      "opcoes": { "A": "6 planetas", "B": "7 planetas", "C": "8 planetas", "D": "10 planetas" },
+      "correta": "C",
+      "explicacao": "São 8 planetas: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno!"
+    },
+    {
+      "id": 330,
+      "tema": 3,
+      "nivel": "estrela3",
+      "pergunta": "O que é um animal HERBÍVORO?",
+      "opcoes": { "A": "Come apenas carne", "B": "Come apenas plantas e vegetais", "C": "Vive só debaixo da terra", "D": "Não bebe água" },
+      "correta": "B",
+      "explicacao": "Animais herbívoros, como a girafa e a vaca, comem folhinhas, frutas e capim!"
+    },
+
+    {
+      "id": 401,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "O que devemos fazer quando o semáforo dos carros está VERMELHO?",
+      "opcoes": { "A": "Acelerar", "B": "Parar", "C": "Buzinar", "D": "Dar ré" },
+      "correta": "B",
+      "explicacao": "Vermelho significa PARE! Amarelo é atenção e verde é siga."
+    },
+    {
+      "id": 402,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual profissional cuida da nossa saúde quando ficamos doentes?",
+      "opcoes": { "A": "Padeiro", "B": "Médico", "C": "Carteiro", "D": "Piloto" },
+      "correta": "B",
+      "explicacao": "Médicos e enfermeiros cuidam da nossa saúde para ficarmos bem rapidinho!"
+    },
+    {
+      "id": 403,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual destes é um meio de transporte AÉREO (voa no céu)?",
+      "opcoes": { "A": "Navio", "B": "Trem", "C": "Avião", "D": "Bicicleta" },
+      "correta": "C",
+      "explicacao": "O avião e o helicóptero são meios de transporte aéreos porque voam pelo céu!"
+    },
+    {
+      "id": 404,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual lugar da rua é o mais seguro para atravessar a pé?",
+      "opcoes": { "A": "Na faixa de pedestres", "B": "Entre carros andando", "C": "Na curva da rua", "D": "Correndo sem olhar" },
+      "correta": "A",
+      "explicacao": "Sempre atravessamos na faixa de pedestres olhando para os dois lados!"
+    },
+    {
+      "id": 405,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual profissional apaga incêndios e salva pessoas em perigo?",
+      "opcoes": { "A": "Bombeiro", "B": "Dentista", "C": "Pintor", "D": "Garçom" },
+      "correta": "A",
+      "explicacao": "Os bombeiros são heróis corajosos que apagam o fogo e fazem resgates!"
+    },
+    {
+      "id": 406,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual estação do ano é a mais quente e ótima para ir à praia?",
+      "opcoes": { "A": "Inverno", "B": "Verão", "C": "Outono", "D": "Geada" },
+      "correta": "B",
+      "explicacao": "O verão é a estação do calor, do sol forte e das férias!"
+    },
+    {
+      "id": 407,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual meio de transporte anda sobre trilhos?",
+      "opcoes": { "A": "Barco", "B": "Trem", "C": "Moto", "D": "Balão" },
+      "correta": "B",
+      "explicacao": "O trem e o metrô correm rapidinho em cima dos trilhos!"
+    },
+    {
+      "id": 408,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Quem trabalha ensinando os alunos na escola?",
+      "opcoes": { "A": "Professor", "B": "Astronauta", "C": "Marinheiro", "D": "Mecânico" },
+      "correta": "A",
+      "explicacao": "O professor e a professora ajudam a gente a ler, contar e descobrir o mundo!"
+    },
+    {
+      "id": 409,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Qual destes objetos é um meio de COMUNICAÇÃO para falar com quem está longe?",
+      "opcoes": { "A": "Telefone", "B": "Colher", "C": "Cadeira", "D": "Martelo" },
+      "correta": "A",
+      "explicacao": "O telefone, a carta, o rádio e a TV servem para nos comunicarmos!"
+    },
+    {
+      "id": 410,
+      "tema": 4,
+      "nivel": "estrela1",
+      "pergunta": "Na escola, onde guardamos e pegamos livros para ler?",
+      "opcoes": { "A": "Biblioteca", "B": "Cozinha", "C": "Estacionamento", "D": "Padaria" },
+      "correta": "A",
+      "explicacao": "A biblioteca é um cantinho mágico cheio de livros e histórias!"
+    },
+    {
+      "id": 411,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual estação do ano é famosa por ter muitas flores nascendo?",
+      "opcoes": { "A": "Inverno", "B": "Primavera", "C": "Outono", "D": "Verão" },
+      "correta": "B",
+      "explicacao": "A primavera é conhecida como a estação das flores!"
+    },
+    {
+      "id": 412,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "O que é uma ZONA RURAL?",
+      "opcoes": { "A": "Lugar cheio de prédios e avenidas", "B": "O campo, com fazendas, sítios e plantações", "C": "Um shopping center", "D": "Um aeroporto" },
+      "correta": "B",
+      "explicacao": "Zona rural é o campo (fazendas e sítios), e zona urbana é a cidade!"
+    },
+    {
+      "id": 413,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual festa popular brasileira tem fogueira, bandeirinhas, quadrilha e paçoca?",
+      "opcoes": { "A": "Festa Junina", "B": "Páscoa", "C": "Natal", "D": "Ano Novo" },
+      "correta": "A",
+      "explicacao": "A Festa Junina acontece em junho com música caipira, comidas típicas e muita alegria!"
+    },
+    {
+      "id": 414,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual personagem do folclore brasileiro tem uma perna só e usa gorro vermelho?",
+      "opcoes": { "A": "Curupira", "B": "Saci-Pererê", "C": "Boto-cor-de-rosa", "D": "Boitatá" },
+      "correta": "B",
+      "explicacao": "O Saci-Pererê pula de uma perna só, usa gorro vermelho e adora fazer travessuras!"
+    },
+    {
+      "id": 415,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Quantos meses tem um ano inteiro?",
+      "opcoes": { "A": "7 meses", "B": "10 meses", "C": "12 meses", "D": "24 meses" },
+      "correta": "C",
+      "explicacao": "O ano tem 12 meses, começando em janeiro e terminando em dezembro!"
+    },
+    {
+      "id": 416,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Quantos dias tem uma semana?",
+      "opcoes": { "A": "5 dias", "B": "6 dias", "C": "7 dias", "D": "8 dias" },
+      "correta": "C",
+      "explicacao": "São 7 dias: domingo, segunda, terça, quarta, quinta, sexta e sábado!"
+    },
+    {
+      "id": 417,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual equipamento é obrigatório usar no banco do carro para nossa segurança?",
+      "opcoes": { "A": "Cinto de segurança", "B": "Boné", "C": "Guarda-chuva", "D": "Óculos escuros" },
+      "correta": "A",
+      "explicacao": "O cinto de segurança e a cadeirinha protegem todos em cada passeio de carro!"
+    },
+    {
+      "id": 418,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual personagem do folclore protege a floresta e tem os pés virados para trás?",
+      "opcoes": { "A": "Saci", "B": "Curupira", "C": "Iara", "D": "Mula sem Cabeça" },
+      "correta": "B",
+      "explicacao": "O Curupira tem cabelos de fogo e pés para trás para despistar quem tenta destruir a mata!"
+    },
+    {
+      "id": 419,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Quem foram os primeiros habitantes do Brasil, muito antes de os portugueses chegarem?",
+      "opcoes": { "A": "Os povos indígenas", "B": "Os vikings", "C": "Os egípcios", "D": "Os romanos" },
+      "correta": "A",
+      "explicacao": "Os povos indígenas já viviam no Brasil e nos ensinaram muitas palavras e costumes!"
+    },
+    {
+      "id": 420,
+      "tema": 4,
+      "nivel": "estrela2",
+      "pergunta": "Qual meio de transporte é AQUÁTICO (navega na água)?",
+      "opcoes": { "A": "Ônibus", "B": "Navio", "C": "Helicóptero", "D": "Caminhão" },
+      "correta": "B",
+      "explicacao": "Navios, barcos e canoas navegam pelos rios e mares!"
+    },
+    {
+      "id": 421,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Qual é a capital do Brasil?",
+      "opcoes": { "A": "São Paulo", "B": "Rio de Janeiro", "C": "Brasília", "D": "Salvador" },
+      "correta": "C",
+      "explicacao": "Brasília é a capital do Brasil desde 1960 e tem o formato parecido com um avião!"
+    },
+    {
+      "id": 422,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Em que direção o Sol nasce todas as manhãs?",
+      "opcoes": { "A": "Norte", "B": "Sul", "C": "Leste", "D": "Oeste" },
+      "correta": "C",
+      "explicacao": "O Sol sempre nasce no Leste e se põe no Oeste!"
+    },
+    {
+      "id": 423,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Qual é a maior floresta tropical do Brasil e do mundo?",
+      "opcoes": { "A": "Floresta Amazônica", "B": "Deserto do Saara", "C": "Savana", "D": "Tundra" },
+      "correta": "A",
+      "explicacao": "A Floresta Amazônica abriga milhões de espécies de plantas, animais e rios gigantes!"
+    },
+    {
+      "id": 424,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "O que comemoramos no dia 7 de setembro no Brasil?",
+      "opcoes": { "A": "Dia das Crianças", "B": "Independência do Brasil", "C": "Natal", "D": "Carnaval" },
+      "correta": "B",
+      "explicacao": "Em 7 de setembro de 1822 foi declarada a Independência do Brasil!"
+    },
+    {
+      "id": 425,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Qual instrumento usa uma agulha magnética que sempre aponta para o Norte?",
+      "opcoes": { "A": "Bússola", "B": "Termômetro", "C": "Régua", "D": "Balança" },
+      "correta": "A",
+      "explicacao": "A bússola ajuda exploradores e navegadores a encontrar o caminho certo!"
+    },
+    {
+      "id": 426,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Como se chama o conjunto de vários quarteirões, casas, lojas e praças dentro de uma cidade?",
+      "opcoes": { "A": "Bairro", "B": "Continente", "C": "Oceano", "D": "Planeta" },
+      "correta": "A",
+      "explicacao": "Uma cidade é dividida em vários bairros onde moram as famílias e existem escolas e comércios!"
+    },
+    {
+      "id": 427,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Em qual estação do ano muitas folhas das árvores caem e o clima começa a esfriar?",
+      "opcoes": { "A": "Verão", "B": "Outono", "C": "Primavera", "D": "Calorão" },
+      "correta": "B",
+      "explicacao": "No outono, as folhas ficam alaranjadas e caem, preparando a chegada do inverno!"
+    },
+    {
+      "id": 428,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "O que significa respeitar a diversidade cultural na escola?",
+      "opcoes": { "A": "Achar que só um jeito é certo", "B": "Valorizar e respeitar pessoas de diferentes costumes e origens", "C": "Brincar só sozinho", "D": "Não ouvir os colegas" },
+      "correta": "B",
+      "explicacao": "Cada pessoa e família tem histórias únicas, e respeitar as diferenças torna tudo melhor!"
+    },
+    {
+      "id": 429,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Qual oceano banha todas as praias do Brasil?",
+      "opcoes": { "A": "Oceano Índico", "B": "Oceano Atlântico", "C": "Oceano Pacífico", "D": "Oceano Ártico" },
+      "correta": "B",
+      "explicacao": "Todo o litoral brasileiro é banhado pelas águas do Oceano Atlântico!"
+    },
+    {
+      "id": 430,
+      "tema": 4,
+      "nivel": "estrela3",
+      "pergunta": "Qual comida famosa da cultura brasileira tem origem indígena e é feita de mandioca?",
+      "opcoes": { "A": "Tapioca", "B": "Sushi", "C": "Pizza", "D": "Croissant" },
+      "correta": "A",
+      "explicacao": "A tapioca e a farinha de mandioca são heranças deliciosas dos povos indígenas!"
+    },
+
+    {
+      "id": 501,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Como se diz AZUL em inglês?",
+      "opcoes": { "A": "Red", "B": "Blue", "C": "Green", "D": "Yellow" },
+      "correta": "B",
+      "explicacao": "BLUE significa azul — igual ao céu bonito de um dia ensolarado!"
+    },
+    {
+      "id": 502,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual animal é chamado de DOG em inglês?",
+      "opcoes": { "A": "Gato", "B": "Cachorro", "C": "Peixe", "D": "Pássaro" },
+      "correta": "B",
+      "explicacao": "DOG é cachorro em inglês! E gato é CAT."
+    },
+    {
+      "id": 503,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual número é FIVE em inglês?",
+      "opcoes": { "A": "3", "B": "4", "C": "5", "D": "6" },
+      "correta": "C",
+      "explicacao": "One (1), two (2), three (3), four (4), FIVE (5)!"
+    },
+    {
+      "id": 504,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "O que significa HELLO em português?",
+      "opcoes": { "A": "Tchau", "B": "Olá / Oi", "C": "Obrigado", "D": "Boa noite" },
+      "correta": "B",
+      "explicacao": "Usamos HELLO (ou HI) para cumprimentar os amigos dizendo Olá!"
+    },
+    {
+      "id": 505,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual fruta é chamada de APPLE em inglês?",
+      "opcoes": { "A": "Banana", "B": "Uva", "C": "Maçã", "D": "Laranja" },
+      "correta": "C",
+      "explicacao": "APPLE significa maçã! Uma fruta vermelhinha e crocante."
+    },
+    {
+      "id": 506,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Como se diz VERMELHO em inglês?",
+      "opcoes": { "A": "Red", "B": "Pink", "C": "Black", "D": "White" },
+      "correta": "A",
+      "explicacao": "RED é vermelho, como o morango e o caminhão de bombeiros!"
+    },
+    {
+      "id": 507,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual animal é CAT em inglês?",
+      "opcoes": { "A": "Leão", "B": "Gato", "C": "Cavalo", "D": "Pato" },
+      "correta": "B",
+      "explicacao": "CAT é gato em inglês — miau!"
+    },
+    {
+      "id": 508,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual cor é YELLOW em português?",
+      "opcoes": { "A": "Verde", "B": "Roxo", "C": "Amarelo", "D": "Cinza" },
+      "correta": "C",
+      "explicacao": "YELLOW é amarelo, da cor do Sol e da banana!"
+    },
+    {
+      "id": 509,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Qual número é TEN em inglês?",
+      "opcoes": { "A": "8", "B": "9", "C": "10", "D": "12" },
+      "correta": "C",
+      "explicacao": "TEN é o número 10 — todos os dedinhos das duas mãos!"
+    },
+    {
+      "id": 510,
+      "tema": 5,
+      "nivel": "estrela1",
+      "pergunta": "Como se diz VERDE em inglês?",
+      "opcoes": { "A": "Orange", "B": "Green", "C": "Brown", "D": "Purple" },
+      "correta": "B",
+      "explicacao": "GREEN é verde, como as folhas das árvores!"
+    },
+    {
+      "id": 511,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "O que significa THANK YOU em português?",
+      "opcoes": { "A": "Desculpa", "B": "Obrigado", "C": "Por favor", "D": "Bom dia" },
+      "correta": "B",
+      "explicacao": "THANK YOU significa Obrigado — uma palavrinha mágica muito educada!"
+    },
+    {
+      "id": 512,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual objeto escolar é chamado de BOOK em inglês?",
+      "opcoes": { "A": "Lápis", "B": "Borracha", "C": "Livro", "D": "Mochila" },
+      "correta": "C",
+      "explicacao": "BOOK significa livro! E caderno é NOTEBOOK."
+    },
+    {
+      "id": 513,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Quem da família é chamado de MOTHER (ou MOM) em inglês?",
+      "opcoes": { "A": "Pai", "B": "Mãe", "C": "Irmão", "D": "Avô" },
+      "correta": "B",
+      "explicacao": "MOTHER / MOM é mãe, e FATHER / DAD é pai!"
+    },
+    {
+      "id": 514,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual animal é BIRD em inglês?",
+      "opcoes": { "A": "Peixe", "B": "Pássaro", "C": "Coelho", "D": "Urso" },
+      "correta": "B",
+      "explicacao": "BIRD é pássaro — aquele que voa lá no alto!"
+    },
+    {
+      "id": 515,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual número é TWELVE em inglês?",
+      "opcoes": { "A": "11", "B": "12", "C": "13", "D": "20" },
+      "correta": "B",
+      "explicacao": "Eleven é 11 e TWELVE é 12!"
+    },
+    {
+      "id": 516,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Como se diz BOM DIA em inglês?",
+      "opcoes": { "A": "Good night", "B": "Good morning", "C": "Goodbye", "D": "See you" },
+      "correta": "B",
+      "explicacao": "GOOD MORNING significa Bom dia! Usamos logo quando acordamos."
+    },
+    {
+      "id": 517,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual objeto da escola é PENCIL em inglês?",
+      "opcoes": { "A": "Lápis", "B": "Régua", "C": "Tesoura", "D": "Mesa" },
+      "correta": "A",
+      "explicacao": "PENCIL é lápis! E lápis de cor é COLORED PENCIL."
+    },
+    {
+      "id": 518,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual animal é FISH em inglês?",
+      "opcoes": { "A": "Sapo", "B": "Peixe", "C": "Vaca", "D": "Macaco" },
+      "correta": "B",
+      "explicacao": "FISH é peixe! Glub, glub!"
+    },
+    {
+      "id": 519,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "Qual cor é PURPLE em português?",
+      "opcoes": { "A": "Rosa", "B": "Marrom", "C": "Roxo", "D": "Laranja" },
+      "correta": "C",
+      "explicacao": "PURPLE significa roxo, como a uva bem docinha!"
+    },
+    {
+      "id": 520,
+      "tema": 5,
+      "nivel": "estrela2",
+      "pergunta": "O que é WATER em português?",
+      "opcoes": { "A": "Leite", "B": "Água", "C": "Suco", "D": "Pão" },
+      "correta": "B",
+      "explicacao": "WATER significa água — muito importante beber água todos os dias!"
+    },
+    {
+      "id": 521,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual número é TWENTY em inglês?",
+      "opcoes": { "A": "12", "B": "15", "C": "18", "D": "20" },
+      "correta": "D",
+      "explicacao": "TWENTY é o número 20 em inglês!"
+    },
+    {
+      "id": 522,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Como se diz IRMÃ em inglês?",
+      "opcoes": { "A": "Brother", "B": "Sister", "C": "Uncle", "D": "Grandma" },
+      "correta": "B",
+      "explicacao": "SISTER é irmã e BROTHER é irmão!"
+    },
+    {
+      "id": 523,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual fruta é STRAWBERRY em inglês?",
+      "opcoes": { "A": "Melancia", "B": "Morango", "C": "Abacaxi", "D": "Pera" },
+      "correta": "B",
+      "explicacao": "STRAWBERRY é morango — uma frutinha vermelha deliciosa!"
+    },
+    {
+      "id": 524,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual objeto escolar é BACKPACK em inglês?",
+      "opcoes": { "A": "Caderno", "B": "Estojo", "C": "Mochila", "D": "Lousa" },
+      "correta": "C",
+      "explicacao": "BACKPACK significa mochila — porque levamos nas costas (back)!"
+    },
+    {
+      "id": 525,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual número é FIFTEEN em inglês?",
+      "opcoes": { "A": "14", "B": "15", "C": "16", "D": "50" },
+      "correta": "B",
+      "explicacao": "FIFTEEN é 15! Os números de 13 a 19 em inglês terminam em '-teen'."
+    },
+    {
+      "id": 526,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual animal é MONKEY em inglês?",
+      "opcoes": { "A": "Tigre", "B": "Elefante", "C": "Macaco", "D": "Girafa" },
+      "correta": "C",
+      "explicacao": "MONKEY é macaco! Ele adora pular de galho em galho."
+    },
+    {
+      "id": 527,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "O que significa PLEASE em português?",
+      "opcoes": { "A": "Por favor", "B": "De nada", "C": "Com licença", "D": "Tchau" },
+      "correta": "A",
+      "explicacao": "PLEASE significa Por favor — outra palavrinha mágica super gentil!"
+    },
+    {
+      "id": 528,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual comida é BREAD em inglês?",
+      "opcoes": { "A": "Queijo", "B": "Pão", "C": "Arroz", "D": "Bolo" },
+      "correta": "B",
+      "explicacao": "BREAD é pão, e CHEESE é queijo!"
+    },
+    {
+      "id": 529,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Qual animal é BUTTERFLY em inglês?",
+      "opcoes": { "A": "Abelha", "B": "Borboleta", "C": "Joaninha", "D": "Formiga" },
+      "correta": "B",
+      "explicacao": "BUTTERFLY é borboleta — cheia de cores nas asas!"
+    },
+    {
+      "id": 530,
+      "tema": 5,
+      "nivel": "estrela3",
+      "pergunta": "Como se diz BOA NOITE (na hora de dormir) em inglês?",
+      "opcoes": { "A": "Good afternoon", "B": "Good morning", "C": "Good night", "D": "Happy birthday" },
+      "correta": "C",
+      "explicacao": "GOOD NIGHT é boa noite quando vamos dormir e descansar!"
+    },
+
+    {
+      "id": 601,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "br",
+      "pergunta": "De qual país é esta bandeira verde, amarela, azul e branca?",
+      "opcoes": { "A": "Argentina", "B": "Brasil", "C": "Portugal", "D": "México" },
+      "correta": "B",
+      "explicacao": "É a bandeira do nosso querido Brasil, cheia de estrelas que representam os estados!"
+    },
+    {
+      "id": 602,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "ar",
+      "pergunta": "Esta bandeira azul-clara e branca com um Sol no meio é de qual país?",
+      "opcoes": { "A": "Argentina", "B": "Uruguai", "C": "Chile", "D": "Espanha" },
+      "correta": "A",
+      "explicacao": "A bandeira da Argentina tem um Sol dourado bem no centro!"
+    },
+    {
+      "id": 603,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "jp",
+      "pergunta": "Qual país tem a bandeira branca com um círculo vermelho no centro?",
+      "opcoes": { "A": "China", "B": "Japão", "C": "Coreia do Sul", "D": "Itália" },
+      "correta": "B",
+      "explicacao": "É o Japão, conhecido como a Terra do Sol Nascente!"
+    },
+    {
+      "id": 604,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "us",
+      "pergunta": "Esta bandeira cheia de listras e 50 estrelas pertence a qual país?",
+      "opcoes": { "A": "Canadá", "B": "Estados Unidos", "C": "Reino Unido", "D": "Austrália" },
+      "correta": "B",
+      "explicacao": "São os Estados Unidos! Cada uma das 50 estrelas representa um estado do país."
+    },
+    {
+      "id": 605,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "pt",
+      "pergunta": "De qual país europeu, que também fala português, é esta bandeira?",
+      "opcoes": { "A": "Espanha", "B": "Portugal", "C": "França", "D": "Itália" },
+      "correta": "B",
+      "explicacao": "É Portugal! Lá também se fala a língua portuguesa, assim como no Brasil."
+    },
+    {
+      "id": 606,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "it",
+      "pergunta": "Qual país famoso pela pizza e pelo macarrão tem esta bandeira verde, branca e vermelha?",
+      "opcoes": { "A": "França", "B": "Itália", "C": "Alemanha", "D": "Irlanda" },
+      "correta": "B",
+      "explicacao": "É a Itália! No mapa, esse país tem até o formato parecido com uma bota."
+    },
+    {
+      "id": 607,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "fr",
+      "pergunta": "De qual país, onde fica a Torre Eiffel, é esta bandeira azul, branca e vermelha?",
+      "opcoes": { "A": "França", "B": "Bélgica", "C": "Holanda", "D": "Rússia" },
+      "correta": "A",
+      "explicacao": "É a França, cuja capital é Paris!"
+    },
+    {
+      "id": 608,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "ca",
+      "pergunta": "Qual país tem uma folha vermelha bem grande no meio da bandeira?",
+      "opcoes": { "A": "Suíça", "B": "Canadá", "C": "Peru", "D": "Áustria" },
+      "correta": "B",
+      "explicacao": "É o Canadá! A folha na bandeira é a folha de bordo (maple)."
+    },
+    {
+      "id": 609,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "de",
+      "pergunta": "Esta bandeira com faixas preta, vermelha e amarela é de qual país?",
+      "opcoes": { "A": "Espanha", "B": "Alemanha", "C": "Bélgica", "D": "Suécia" },
+      "correta": "B",
+      "explicacao": "É a Alemanha, um país europeu cheio de castelos e futebol!"
+    },
+    {
+      "id": 610,
+      "tema": 6,
+      "nivel": "estrela1",
+      "bandeira": "es",
+      "pergunta": "De qual país é esta bandeira vermelha e amarela com um brasão?",
+      "opcoes": { "A": "Portugal", "B": "Espanha", "C": "Colômbia", "D": "México" },
+      "correta": "B",
+      "explicacao": "É a Espanha, onde ficam Madri e Barcelona!"
+    },
+    {
+      "id": 611,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "mx",
+      "pergunta": "Esta bandeira tem uma águia no centro. De qual país ela é?",
+      "opcoes": { "A": "Itália", "B": "México", "C": "Peru", "D": "Chile" },
+      "correta": "B",
+      "explicacao": "É o México! A águia está pousada em um cacto no meio da bandeira."
+    },
+    {
+      "id": 612,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "gb",
+      "pergunta": "Esta bandeira com cruzes vermelhas e brancas no fundo azul é de qual país?",
+      "opcoes": { "A": "Austrália", "B": "Reino Unido", "C": "Estados Unidos", "D": "Noruega" },
+      "correta": "B",
+      "explicacao": "É o Reino Unido (onde fica a Inglaterra e a cidade de Londres)!"
+    },
+    {
+      "id": 613,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "ch",
+      "pergunta": "Qual país tem a bandeira vermelha quadrada com uma cruz branca no meio?",
+      "opcoes": { "A": "Suíça", "B": "Dinamarca", "C": "Inglaterra", "D": "Áustria" },
+      "correta": "A",
+      "explicacao": "É a Suíça, famosa pelos chocolates, relógios e montanhas de neve!"
+    },
+    {
+      "id": 614,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "cn",
+      "pergunta": "Qual país asiático tem esta bandeira vermelha com estrelas amarelas?",
+      "opcoes": { "A": "Japão", "B": "China", "C": "Vietnã", "D": "Coreia do Sul" },
+      "correta": "B",
+      "explicacao": "É a China, lar dos ursos pandas gigantes e da Grande Muralha!"
+    },
+    {
+      "id": 615,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "uy",
+      "pergunta": "De qual vizinho do Brasil é esta bandeira listrada de azul e branco com um Sol no canto?",
+      "opcoes": { "A": "Paraguai", "B": "Uruguai", "C": "Argentina", "D": "Grécia" },
+      "correta": "B",
+      "explicacao": "É o Uruguai, nosso vizinho lá no sul, com capital em Montevidéu!"
+    },
+    {
+      "id": 616,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "cl",
+      "pergunta": "Qual país sul-americano tem esta bandeira com uma estrela branca no quadrado azul?",
+      "opcoes": { "A": "Chile", "B": "Cuba", "C": "Peru", "D": "Paraguai" },
+      "correta": "A",
+      "explicacao": "É o Chile, um país bem comprido ao lado da Cordilheira dos Andes!"
+    },
+    {
+      "id": 617,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "au",
+      "pergunta": "Qual país, famoso pelos cangurus e coalas, tem esta bandeira cheia de estrelas?",
+      "opcoes": { "A": "Reino Unido", "B": "Austrália", "C": "Estados Unidos", "D": "Canadá" },
+      "correta": "B",
+      "explicacao": "É a Austrália, na Oceania, que mostra o Cruzeiro do Sul na bandeira!"
+    },
+    {
+      "id": 618,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "kr",
+      "pergunta": "Qual país tem esta bandeira branca com um círculo azul e vermelho no centro?",
+      "opcoes": { "A": "Japão", "B": "Coreia do Sul", "C": "Tailândia", "D": "Índia" },
+      "correta": "B",
+      "explicacao": "É a Coreia do Sul, país muito tecnológico cuja capital é Seul!"
+    },
+    {
+      "id": 619,
+      "tema": 6,
+      "nivel": "estrela2",
+      "pergunta": "Em qual continente fica o Brasil?",
+      "opcoes": { "A": "Europa", "B": "África", "C": "América do Sul", "D": "Ásia" },
+      "correta": "C",
+      "explicacao": "O Brasil é o maior país da América do Sul!"
+    },
+    {
+      "id": 620,
+      "tema": 6,
+      "nivel": "estrela2",
+      "bandeira": "za",
+      "pergunta": "Esta bandeira super colorida com formato de 'Y' é de qual país africano?",
+      "opcoes": { "A": "Egito", "B": "África do Sul", "C": "Marrocos", "D": "Angola" },
+      "correta": "B",
+      "explicacao": "É a África do Sul, famosa pelos safáris com leões, girafas e elefantes!"
+    },
+    {
+      "id": 621,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "eg",
+      "pergunta": "De qual país das grandes pirâmides e faraós é esta bandeira?",
+      "opcoes": { "A": "Marrocos", "B": "Egito", "C": "Índia", "D": "Grécia" },
+      "correta": "B",
+      "explicacao": "É o Egito, na África, cortado pelo famoso Rio Nilo!"
+    },
+    {
+      "id": 622,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "gr",
+      "pergunta": "Esta bandeira azul e branca com listras e uma cruz no canto é de qual país?",
+      "opcoes": { "A": "Finlândia", "B": "Grécia", "C": "Israel", "D": "Suécia" },
+      "correta": "B",
+      "explicacao": "É a Grécia, onde nasceram os Jogos Olímpicos há muito tempo!"
+    },
+    {
+      "id": 623,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "in",
+      "pergunta": "Qual país tem esta bandeira laranja, branca e verde com uma roda azul no meio?",
+      "opcoes": { "A": "Irlanda", "B": "Índia", "C": "México", "D": "Hungria" },
+      "correta": "B",
+      "explicacao": "É a Índia, na Ásia, onde fica o lindo palácio Taj Mahal!"
+    },
+    {
+      "id": 624,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "se",
+      "pergunta": "De qual país europeu é esta bandeira azul com uma cruz amarela?",
+      "opcoes": { "A": "Suécia", "B": "Noruega", "C": "Dinamarca", "D": "Finlândia" },
+      "correta": "A",
+      "explicacao": "É a Suécia, um país geladinho do norte da Europa!"
+    },
+    {
+      "id": 625,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "co",
+      "pergunta": "Qual país vizinho do Brasil tem a bandeira com faixa amarela larga, azul e vermelha?",
+      "opcoes": { "A": "Colômbia", "B": "Bolívia", "C": "Peru", "D": "Paraguai" },
+      "correta": "A",
+      "explicacao": "É a Colômbia! A faixa amarela ocupa metade da bandeira."
+    },
+    {
+      "id": 626,
+      "tema": 6,
+      "nivel": "estrela3",
+      "pergunta": "Qual é a capital da França?",
+      "opcoes": { "A": "Roma", "B": "Paris", "C": "Lisboa", "D": "Madri" },
+      "correta": "B",
+      "explicacao": "Paris é a capital da França e o lar da famosa Torre Eiffel!"
+    },
+    {
+      "id": 627,
+      "tema": 6,
+      "nivel": "estrela3",
+      "pergunta": "Qual é a capital do Japão?",
+      "opcoes": { "A": "Pequim", "B": "Tóquio", "C": "Seul", "D": "Bangkok" },
+      "correta": "B",
+      "explicacao": "Tóquio é a capital do Japão e uma das maiores cidades do mundo!"
+    },
+    {
+      "id": 628,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "nl",
+      "pergunta": "Qual país das bicicletas e tulipas tem esta bandeira vermelha, branca e azul na horizontal?",
+      "opcoes": { "A": "França", "B": "Holanda (Países Baixos)", "C": "Rússia", "D": "Polônia" },
+      "correta": "B",
+      "explicacao": "É a Holanda (Países Baixos), famosa pelos moinhos de vento e flores!"
+    },
+    {
+      "id": 629,
+      "tema": 6,
+      "nivel": "estrela3",
+      "pergunta": "Qual é a capital de Portugal?",
+      "opcoes": { "A": "Porto", "B": "Lisboa", "C": "Madri", "D": "Roma" },
+      "correta": "B",
+      "explicacao": "Lisboa é a capital de Portugal, cheia de bondinhos amarelos!"
+    },
+    {
+      "id": 630,
+      "tema": 6,
+      "nivel": "estrela3",
+      "bandeira": "ma",
+      "pergunta": "Qual país do norte da África tem esta bandeira vermelha com uma estrela verde?",
+      "opcoes": { "A": "Marrocos", "B": "Turquia", "C": "Tunísia", "D": "Vietnã" },
+      "correta": "A",
+      "explicacao": "É o Marrocos, na África, perto do Deserto do Saara!"
+    },
+
+    {
+      "id": 701,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "O que é, o que é: cai em pé e corre deitado?",
+      "opcoes": { "A": "A chuva", "B": "O vento", "C": "O lápis", "D": "A bola" },
+      "correta": "A",
+      "explicacao": "A chuva cai em pé do céu e depois escorre deitada pela rua!"
+    },
+    {
+      "id": 702,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "O que é, o que é: tem coroa, mas não é rei; tem escamas, mas não é peixe?",
+      "opcoes": { "A": "Abacaxi", "B": "Banana", "C": "Melancia", "D": "Uva" },
+      "correta": "A",
+      "explicacao": "O abacaxi tem uma coroa de folhas no topo e a casca parece cheia de escamas!"
+    },
+    {
+      "id": 703,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Quantos jogadores de cada time entram em campo no futebol de campo?",
+      "opcoes": { "A": "5 jogadores", "B": "7 jogadores", "C": "11 jogadores", "D": "15 jogadores" },
+      "correta": "C",
+      "explicacao": "Cada time entra em campo com 11 jogadores: 1 goleiro e 10 na linha!"
+    },
+    {
+      "id": 704,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Complete a sequência: 2, 4, 6, 8, ___?",
+      "opcoes": { "A": "9", "B": "10", "C": "11", "D": "12" },
+      "correta": "B",
+      "explicacao": "Os números estão pulando de 2 em 2! Depois do 8 vem o 10."
+    },
+    {
+      "id": 705,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "O que é, o que é: tem dentes, mas não morde?",
+      "opcoes": { "A": "O pente", "B": "O sapato", "C": "O copo", "D": "O livro" },
+      "correta": "A",
+      "explicacao": "O pente (e o alho também!) tem dentes mas nunca morde ninguém!"
+    },
+    {
+      "id": 706,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Qual animal é famoso por ter o pescoço mais comprido do mundo?",
+      "opcoes": { "A": "Elefante", "B": "Girafa", "C": "Leão", "D": "Cavalo" },
+      "correta": "B",
+      "explicacao": "A girafa usa seu pescoço compridão para alcançar as folhas bem no alto das árvores!"
+    },
+    {
+      "id": 707,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Se misturarmos tinta AMARELA com tinta AZUL, qual cor aparece?",
+      "opcoes": { "A": "Roxo", "B": "Verde", "C": "Laranja", "D": "Marrom" },
+      "correta": "B",
+      "explicacao": "Amarelo + Azul = Verde! Que mágica legal das cores!"
+    },
+    {
+      "id": 708,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "O que é, o que é: quanto mais seca, mais molhada fica?",
+      "opcoes": { "A": "A toalha", "B": "A pedra", "C": "O sol", "D": "A nuvem" },
+      "correta": "A",
+      "explicacao": "Quando a toalha seca a gente depois do banho, ela vai ficando molhada!"
+    },
+    {
+      "id": 709,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Qual destes NÃO combina com o grupo: Maçã, Banana, Bola, Uva?",
+      "opcoes": { "A": "Maçã", "B": "Banana", "C": "Bola", "D": "Uva" },
+      "correta": "C",
+      "explicacao": "Bola é um brinquedo, enquanto maçã, banana e uva são frutas!"
+    },
+    {
+      "id": 710,
+      "tema": 7,
+      "nivel": "estrela1",
+      "pergunta": "Quantas cores tem o arco-íris?",
+      "opcoes": { "A": "5 cores", "B": "6 cores", "C": "7 cores", "D": "10 cores" },
+      "correta": "C",
+      "explicacao": "O arco-íris tem 7 cores lindas: vermelho, laranja, amarelo, verde, azul, anil e violeta!"
+    },
+    {
+      "id": 711,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "O que é, o que é: tem capa, mas não é super-herói; tem folhas, mas não é árvore?",
+      "opcoes": { "A": "O livro", "B": "O carro", "C": "O relógio", "D": "O chapéu" },
+      "correta": "A",
+      "explicacao": "O livro tem capa e muitas folhas cheias de histórias!"
+    },
+    {
+      "id": 712,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Complete a sequência: 5, 10, 15, 20, ___?",
+      "opcoes": { "A": "22", "B": "24", "C": "25", "D": "30" },
+      "correta": "C",
+      "explicacao": "A sequência cresce de 5 em 5! Depois de 20 vem 25."
+    },
+    {
+      "id": 713,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Qual é o animal terrestre mais rápido do mundo?",
+      "opcoes": { "A": "Cavalo", "B": "Guepardo (Chita)", "C": "Leão", "D": "Cachorro" },
+      "correta": "B",
+      "explicacao": "O guepardo corre mais rápido que um carro na estrada — passa de 100 km/h!"
+    },
+    {
+      "id": 714,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Em qual esporte os jogadores tentam acertar a bola em uma cesta alta?",
+      "opcoes": { "A": "Vôlei", "B": "Basquete", "C": "Tênis", "D": "Natação" },
+      "correta": "B",
+      "explicacao": "No basquete, cada cesta vale 2 ou 3 pontos!"
+    },
+    {
+      "id": 715,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Se misturarmos tinta VERMELHA com AMARELA, qual cor formamos?",
+      "opcoes": { "A": "Verde", "B": "Laranja", "C": "Roxo", "D": "Azul" },
+      "correta": "B",
+      "explicacao": "Vermelho + Amarelo = Laranja!"
+    },
+    {
+      "id": 716,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "O que é, o que é: passa diante do Sol, mas nunca faz sombra?",
+      "opcoes": { "A": "O vento", "B": "A árvore", "C": "O avião", "D": "A casa" },
+      "correta": "A",
+      "explicacao": "O vento é o ar em movimento — a gente sente, mas ele é invisível e não faz sombra!"
+    },
+    {
+      "id": 717,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Qual animal gigante do mar tem 8 tentáculos e solta tinta quando se assusta?",
+      "opcoes": { "A": "Tubarão", "B": "Polvo", "C": "Golfinho", "D": "Estrela-do-mar" },
+      "correta": "B",
+      "explicacao": "O polvo é super inteligente, tem 8 tentáculos e até 3 corações!"
+    },
+    {
+      "id": 718,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Se ontem foi terça-feira, que dia da semana é HOJE?",
+      "opcoes": { "A": "Segunda-feira", "B": "Quarta-feira", "C": "Quinta-feira", "D": "Sexta-feira" },
+      "correta": "B",
+      "explicacao": "Depois de terça-feira vem quarta-feira!"
+    },
+    {
+      "id": 719,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Qual ave não consegue voar, mas é uma nadadora incrível no gelo?",
+      "opcoes": { "A": "Águia", "B": "Pinguim", "C": "Coruja", "D": "Papagaio" },
+      "correta": "B",
+      "explicacao": "As asas do pinguim funcionam como nadadeiras super rápidas debaixo d'água!"
+    },
+    {
+      "id": 720,
+      "tema": 7,
+      "nivel": "estrela2",
+      "pergunta": "Quantas patas têm juntas 2 cachorros?",
+      "opcoes": { "A": "4 patas", "B": "6 patas", "C": "8 patas", "D": "10 patas" },
+      "correta": "C",
+      "explicacao": "Cada cachorro tem 4 patas, então 2 cachorros têm 4 + 4 = 8 patas!"
+    },
+    {
+      "id": 721,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "O que pesa mais: 1 quilo de algodão ou 1 quilo de ferro?",
+      "opcoes": { "A": "1 quilo de ferro", "B": "1 quilo de algodão", "C": "Os dois pesam igual!", "D": "Nenhum pesa" },
+      "correta": "C",
+      "explicacao": "Pegadinha clássica! Os dois têm exatamente 1 quilo, então pesam igualzinho!"
+    },
+    {
+      "id": 722,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Complete o padrão: 10, 20, 30, 40, ___?",
+      "opcoes": { "A": "45", "B": "50", "C": "60", "D": "55" },
+      "correta": "B",
+      "explicacao": "Estamos contando de 10 em 10 (as dezenas exatas): depois de 40 vem 50!"
+    },
+    {
+      "id": 723,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Em uma corrida, você ultrapassa quem estava em 2º lugar. Em que lugar você fica?",
+      "opcoes": { "A": "1º lugar", "B": "2º lugar", "C": "3º lugar", "D": "4º lugar" },
+      "correta": "B",
+      "explicacao": "Se você passou quem era o 2º, você tomou o lugar dele — agora você está em 2º lugar!"
+    },
+    {
+      "id": 724,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Qual é o maior animal que já existiu na Terra (maior até que os dinossauros)?",
+      "opcoes": { "A": "Elefante africano", "B": "Baleia-azul", "C": "Tiranossauro Rex", "D": "Tubarão-branco" },
+      "correta": "B",
+      "explicacao": "A baleia-azul chega a ter 30 metros — do tamanho de um prédio de 10 andares deitado!"
+    },
+    {
+      "id": 725,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Quantos anéis coloridos tem o símbolo dos Jogos Olímpicos?",
+      "opcoes": { "A": "3 anéis", "B": "4 anéis", "C": "5 anéis", "D": "7 anéis" },
+      "correta": "C",
+      "explicacao": "Os 5 anéis olímpicos representam a união dos 5 continentes habitados do mundo!"
+    },
+    {
+      "id": 726,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "O que é, o que é: quanto mais você tira, maior ele fica?",
+      "opcoes": { "A": "Um buraco", "B": "Um bolo", "C": "Uma mochila", "D": "Um balde" },
+      "correta": "A",
+      "explicacao": "Quanto mais terra você tira de um buraco, maior o buraco fica!"
+    },
+    {
+      "id": 727,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Pedro é mais alto que Lucas. Lucas é mais alto que João. Quem é o mais baixo dos três?",
+      "opcoes": { "A": "Pedro", "B": "Lucas", "C": "João", "D": "Todos iguais" },
+      "correta": "C",
+      "explicacao": "Na ordem do mais alto pro mais baixo: Pedro > Lucas > João. Então João é o mais baixo!"
+    },
+    {
+      "id": 728,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Qual é o único mamífero capaz de voar de verdade?",
+      "opcoes": { "A": "Morcego", "B": "Coruja", "C": "Águia", "D": "Esquilo" },
+      "correta": "A",
+      "explicacao": "O morcego é um mamífero e suas asas são feitas de pele bem fininha!"
+    },
+    {
+      "id": 729,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Qual brasileiro é conhecido mundialmente como o 'Pai da Aviação' por voar com o 14-Bis?",
+      "opcoes": { "A": "Santos Dumont", "B": "Pelé", "C": "Monteiro Lobato", "D": "Machado de Assis" },
+      "correta": "A",
+      "explicacao": "Alberto Santos Dumont construiu e voou o avião 14-Bis em Paris em 1906!"
+    },
+    {
+      "id": 730,
+      "tema": 7,
+      "nivel": "estrela3",
+      "pergunta": "Se você tem 3 caixas e dentro de cada caixa há 2 bolas, quantas bolas existem ao todo?",
+      "opcoes": { "A": "5 bolas", "B": "6 bolas", "C": "8 bolas", "D": "9 bolas" },
+      "correta": "B",
+      "explicacao": "2 + 2 + 2 = 6 bolas no total!"
+    }
+  ]
+}

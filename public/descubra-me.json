@@ -1,0 +1,1237 @@
+{
+  "itens": [
+    {
+      "id": 1,
+      "nome": "Brasil",
+      "aliases": ["brazil"],
+      "categoria": "Bandeiras",
+      "bandeira": "br",
+      "subtitulo": "América do Sul • Capital: Brasília",
+      "dicaExtra": "É o país do futebol, do samba e da Floresta Amazônica!",
+      "dicas": [
+        "Fica na América do Sul.",
+        "A língua falada lá é o Português.",
+        "É o maior país da América do Sul e tem a Floresta Amazônica.",
+        "Sua capital é Brasília."
+      ],
+      "explicacao": "O Brasil é o nosso país, com 26 estados, o Distrito Federal e uma natureza incrível!"
+    },
+    {
+      "id": 2,
+      "nome": "Argentina",
+      "categoria": "Bandeiras",
+      "bandeira": "ar",
+      "subtitulo": "América do Sul • Capital: Buenos Aires",
+      "dicaExtra": "É o país do craque Lionel Messi e do tango!",
+      "dicas": [
+        "Fica na América do Sul, bem pertinho do Brasil.",
+        "Lá as pessoas falam Espanhol.",
+        "É famosa pelo tango, pelo doce de leite e pelo futebol.",
+        "Sua capital é Buenos Aires."
+      ],
+      "explicacao": "A Argentina faz fronteira com o sul do Brasil e tem um Sol dourado na bandeira!"
+    },
+    {
+      "id": 3,
+      "nome": "Japão",
+      "aliases": ["japan"],
+      "categoria": "Bandeiras",
+      "bandeira": "jp",
+      "subtitulo": "Ásia • Capital: Tóquio",
+      "dicaExtra": "É o país dos animes, do sushi e do trem-bala!",
+      "dicas": [
+        "Fica na Ásia e é formado por várias ilhas.",
+        "Lá se fala Japonês.",
+        "É famoso pelos desenhos animados (animes), robôs e sushi.",
+        "Sua capital é Tóquio."
+      ],
+      "explicacao": "O Japão é chamado de Terra do Sol Nascente — por isso o círculo vermelho na bandeira!"
+    },
+    {
+      "id": 4,
+      "nome": "Estados Unidos",
+      "aliases": ["eua", "america"],
+      "categoria": "Bandeiras",
+      "bandeira": "us",
+      "subtitulo": "América do Norte • Capital: Washington",
+      "dicaExtra": "Lá ficam a Disney, a Estátua da Liberdade e Hollywood!",
+      "dicas": [
+        "Fica na América do Norte.",
+        "A língua principal falada lá é o Inglês.",
+        "Tem 50 estrelas na bandeira e abriga os parques da Disney.",
+        "Sua capital é Washington."
+      ],
+      "explicacao": "Os Estados Unidos têm 50 estados representados pelas 50 estrelinhas da bandeira!"
+    },
+    {
+      "id": 5,
+      "nome": "Portugal",
+      "categoria": "Bandeiras",
+      "bandeira": "pt",
+      "subtitulo": "Europa • Capital: Lisboa",
+      "dicaExtra": "País do craque Cristiano Ronaldo e do pastel de nata!",
+      "dicas": [
+        "Fica no continente da Europa.",
+        "Lá também se fala Português, igual ao Brasil!",
+        "É famoso pelos castelos antigos e pelo pastel de Belém.",
+        "Sua capital é Lisboa."
+      ],
+      "explicacao": "Portugal fica na pontinha oeste da Europa e tem a mesma língua do Brasil!"
+    },
+    {
+      "id": 6,
+      "nome": "França",
+      "categoria": "Bandeiras",
+      "bandeira": "fr",
+      "subtitulo": "Europa • Capital: Paris",
+      "dicaExtra": "Onde fica a famosa Torre Eiffel!",
+      "dicas": [
+        "Fica na Europa.",
+        "A língua oficial é o Francês.",
+        "É famosa pela Torre Eiffel, pelo Museu do Louvre e pelo croissant.",
+        "Sua capital é Paris."
+      ],
+      "explicacao": "A França é muito visitada no mundo todo por causa de Paris e da Torre Eiffel!"
+    },
+    {
+      "id": 7,
+      "nome": "Itália",
+      "categoria": "Bandeiras",
+      "bandeira": "it",
+      "subtitulo": "Europa • Capital: Roma",
+      "dicaExtra": "O país da pizza, do macarrão e do Coliseu!",
+      "dicas": [
+        "Fica na Europa e no mapa parece uma bota!",
+        "A língua falada lá é o Italiano.",
+        "Inventou a pizza, o macarrão e o sorvete gelato.",
+        "Sua capital é Roma."
+      ],
+      "explicacao": "A Itália guarda monumentos antigos como o Coliseu e comidas deliciosas!"
+    },
+    {
+      "id": 8,
+      "nome": "Espanha",
+      "categoria": "Bandeiras",
+      "bandeira": "es",
+      "subtitulo": "Europa • Capital: Madri",
+      "dicaExtra": "Onde ficam os times Real Madrid e Barcelona!",
+      "dicas": [
+        "Fica na Europa, bem ao lado de Portugal.",
+        "A língua principal é o Espanhol.",
+        "É famosa pela dança flamenco e por grandes times de futebol.",
+        "Sua capital é Madri."
+      ],
+      "explicacao": "A Espanha fica na Península Ibérica, vizinha de Portugal!"
+    },
+    {
+      "id": 9,
+      "nome": "Alemanha",
+      "categoria": "Bandeiras",
+      "bandeira": "de",
+      "subtitulo": "Europa • Capital: Berlim",
+      "dicaExtra": "Famosa pelos castelos de contos de fadas e automóveis!",
+      "dicas": [
+        "Fica no centro da Europa.",
+        "Lá se fala Alemão.",
+        "Tem muitos castelos antigos e foi onde nasceram os contos dos Irmãos Grimm.",
+        "Sua capital é Berlim."
+      ],
+      "explicacao": "A Alemanha tem uma bandeira com três faixas horizontais: preta, vermelha e amarela!"
+    },
+    {
+      "id": 10,
+      "nome": "Reino Unido",
+      "aliases": ["inglaterra", "gra bretanha"],
+      "categoria": "Bandeiras",
+      "bandeira": "gb",
+      "subtitulo": "Europa • Capital: Londres",
+      "dicaExtra": "Famoso pelos ônibus vermelhos de dois andares e pelo Big Ben!",
+      "dicas": [
+        "Fica em ilhas na Europa.",
+        "Lá se fala Inglês.",
+        "É famoso pelo relógio Big Ben e pelos ônibus vermelhos de dois andares.",
+        "Sua capital é Londres."
+      ],
+      "explicacao": "O Reino Unido junta Inglaterra, Escócia, País de Gales e Irlanda do Norte!"
+    },
+    {
+      "id": 11,
+      "nome": "Canadá",
+      "categoria": "Bandeiras",
+      "bandeira": "ca",
+      "subtitulo": "América do Norte • Capital: Ottawa",
+      "dicaExtra": "Tem uma folha vermelha gigante bem no meio da bandeira!",
+      "dicas": [
+        "Fica no norte da América do Norte.",
+        "Lá se fala Inglês e Francês.",
+        "Faz bastante frio no inverno e tem o símbolo da folha de bordo na bandeira.",
+        "Sua capital é Ottawa."
+      ],
+      "explicacao": "O Canadá é o segundo maior país do mundo em tamanho e adora hóquei no gelo!"
+    },
+    {
+      "id": 12,
+      "nome": "México",
+      "categoria": "Bandeiras",
+      "bandeira": "mx",
+      "subtitulo": "América do Norte • Capital: Cidade do México",
+      "dicaExtra": "País dos tacos, das pirâmides maias e do Chaves!",
+      "dicas": [
+        "Fica na América do Norte, ao sul dos Estados Unidos.",
+        "Lá se fala Espanhol.",
+        "É famoso pelos tacos, chapéus sombreros e antigas pirâmides maias.",
+        "Sua capital é a Cidade do México."
+      ],
+      "explicacao": "No meio da bandeira do México há uma águia pousada em um cacto!"
+    },
+    {
+      "id": 13,
+      "nome": "China",
+      "categoria": "Bandeiras",
+      "bandeira": "cn",
+      "subtitulo": "Ásia • Capital: Pequim",
+      "dicaExtra": "Lar dos ursos pandas fofinhos e da Grande Muralha!",
+      "dicas": [
+        "Fica na Ásia e é um país gigante.",
+        "A língua principal é o Mandarim.",
+        "É a casa dos ursos pandas e da famosa Grande Muralha.",
+        "Sua capital é Pequim."
+      ],
+      "explicacao": "A China inventou o papel, a bússola e tem os pandas mais fofos do planeta!"
+    },
+    {
+      "id": 14,
+      "nome": "Austrália",
+      "categoria": "Bandeiras",
+      "bandeira": "au",
+      "subtitulo": "Oceania • Capital: Camberra",
+      "dicaExtra": "Onde vivem os cangurus que carregam filhotes na bolsa!",
+      "dicas": [
+        "Fica na Oceania e é cercada pelo mar.",
+        "Lá as pessoas falam Inglês.",
+        "É famosa pelos cangurus, coalas e pela Grande Barreira de Corais.",
+        "Sua capital é Camberra."
+      ],
+      "explicacao": "A Austrália é um país-continente cheio de animais únicos como cangurus e coalas!"
+    },
+    {
+      "id": 15,
+      "nome": "Uruguai",
+      "categoria": "Bandeiras",
+      "bandeira": "uy",
+      "subtitulo": "América do Sul • Capital: Montevidéu",
+      "dicaExtra": "Foi o primeiro país a ganhar uma Copa do Mundo de futebol!",
+      "dicas": [
+        "Fica na América do Sul, encostado no Rio Grande do Sul.",
+        "Lá se fala Espanhol.",
+        "Ganhou a primeira Copa do Mundo de futebol da história em 1930.",
+        "Sua capital é Montevidéu."
+      ],
+      "explicacao": "O Uruguai é um vizinho bem amigável do Brasil, com um Sol sorridente na bandeira!"
+    },
+    {
+      "id": 16,
+      "nome": "Chile",
+      "categoria": "Bandeiras",
+      "bandeira": "cl",
+      "subtitulo": "América do Sul • Capital: Santiago",
+      "dicaExtra": "Um país bem compridinho com montanhas cheias de neve!",
+      "dicas": [
+        "Fica na América do Sul, de frente para o Oceano Pacífico.",
+        "Lá se fala Espanhol.",
+        "Tem montanhas gigantes cobertas de neve na Cordilheira dos Andes.",
+        "Sua capital é Santiago."
+      ],
+      "explicacao": "O Chile tem o deserto mais seco do mundo (Atacama) e também geleiras no sul!"
+    },
+    {
+      "id": 17,
+      "nome": "Colômbia",
+      "categoria": "Bandeiras",
+      "bandeira": "co",
+      "subtitulo": "América do Sul • Capital: Bogotá",
+      "dicaExtra": "País cheio de borboletas, café e que inspirou o filme Encanto!",
+      "dicas": [
+        "Fica no norte da América do Sul.",
+        "Lá se fala Espanhol.",
+        "É famosa pelo café, pelas esmeraldas e inspirou o filme Encanto!",
+        "Sua capital é Bogotá."
+      ],
+      "explicacao": "A Colômbia é vizinha do Brasil e tem a maior variedade de pássaros do mundo!"
+    },
+    {
+      "id": 18,
+      "nome": "Peru",
+      "categoria": "Bandeiras",
+      "bandeira": "pe",
+      "subtitulo": "América do Sul • Capital: Lima",
+      "dicaExtra": "Onde ficam as lhamas e a cidade antiga de Machu Picchu!",
+      "dicas": [
+        "Fica na América do Sul, vizinho do Brasil.",
+        "Lá se fala Espanhol.",
+        "É famosa pelas lhamas e pela cidade antiga de Machu Picchu nas montanhas.",
+        "Sua capital é Lima."
+      ],
+      "explicacao": "O Peru guardava o antigo Império Inca e tem a maravilhosa Machu Picchu!"
+    },
+    {
+      "id": 19,
+      "nome": "Paraguai",
+      "categoria": "Bandeiras",
+      "bandeira": "py",
+      "subtitulo": "América do Sul • Capital: Assunção",
+      "dicaExtra": "Divide com o Brasil a gigante Usina de Itaipu!",
+      "dicas": [
+        "Fica na América do Sul, bem no meio do continente.",
+        "Lá se fala Espanhol e Guarani.",
+        "Sua bandeira é especial porque tem um desenho diferente na frente e atrás!",
+        "Sua capital é Assunção."
+      ],
+      "explicacao": "O Paraguai é nosso vizinho e tem uma das únicas bandeiras do mundo com dois lados diferentes!"
+    },
+    {
+      "id": 20,
+      "nome": "Bolívia",
+      "categoria": "Bandeiras",
+      "bandeira": "bo",
+      "subtitulo": "América do Sul • Capital: Sucre / La Paz",
+      "dicaExtra": "Tem o Salar de Uyuni, um deserto de sal que parece um espelho gigante!",
+      "dicas": [
+        "Fica na América do Sul, ao lado do Brasil.",
+        "Lá se fala Espanhol e línguas indígenas.",
+        "Tem o Salar de Uyuni, um deserto de sal branquinho que reflete o céu!",
+        "Suas capitais são Sucre e La Paz."
+      ],
+      "explicacao": "A Bolívia fica bem alta nas montanhas dos Andes e tem paisagens de outro mundo!"
+    },
+    {
+      "id": 21,
+      "nome": "Suíça",
+      "categoria": "Bandeiras",
+      "bandeira": "ch",
+      "subtitulo": "Europa • Capital: Berna",
+      "dicaExtra": "Famosa pelos chocolates, relógios e Alpes cheios de neve!",
+      "dicas": [
+        "Fica na Europa, cercada por montanhas altas.",
+        "Lá se fala Alemão, Francês e Italiano.",
+        "É super famosa pelos chocolates deliciosos e relógios precisos.",
+        "Sua capital é Berna."
+      ],
+      "explicacao": "A bandeira da Suíça é uma das poucas bandeiras quadradas do mundo!"
+    },
+    {
+      "id": 22,
+      "nome": "Holanda",
+      "aliases": ["paises baixos"],
+      "categoria": "Bandeiras",
+      "bandeira": "nl",
+      "subtitulo": "Europa • Capital: Amsterdã",
+      "dicaExtra": "Terra das bicicletas, tulipas coloridas e moinhos de vento!",
+      "dicas": [
+        "Fica na Europa, também chamada de Países Baixos.",
+        "Lá se fala Holandês (Neerlandês).",
+        "Tem mais bicicletas do que pessoas e campos cheios de tulipas!",
+        "Sua capital é Amsterdã."
+      ],
+      "explicacao": "A Holanda é famosa pelos moinhos de vento, queijos e lindas flores coloridas!"
+    },
+    {
+      "id": 23,
+      "nome": "Bélgica",
+      "categoria": "Bandeiras",
+      "bandeira": "be",
+      "subtitulo": "Europa • Capital: Bruxelas",
+      "dicaExtra": "Famosa pelos waffles, chocolates e pelos Smurfs!",
+      "dicas": [
+        "Fica na Europa, entre a França e a Holanda.",
+        "Lá se fala Francês e Holandês.",
+        "É o país que criou os Smurfs e tem waffles deliciosos!",
+        "Sua capital é Bruxelas."
+      ],
+      "explicacao": "A bandeira da Bélgica tem faixas verticais preta, amarela e vermelha!"
+    },
+    {
+      "id": 24,
+      "nome": "Suécia",
+      "categoria": "Bandeiras",
+      "bandeira": "se",
+      "subtitulo": "Europa • Capital: Estocolmo",
+      "dicaExtra": "Onde nasceu o jogo Minecraft!",
+      "dicas": [
+        "Fica no norte da Europa.",
+        "Lá se fala Sueco.",
+        "Foi onde criaram o jogo Minecraft e o Prêmio Nobel!",
+        "Sua capital é Estocolmo."
+      ],
+      "explicacao": "A Suécia tem uma bandeira azul com cruz amarela e muitas florestas e lagos!"
+    },
+    {
+      "id": 25,
+      "nome": "Noruega",
+      "categoria": "Bandeiras",
+      "bandeira": "no",
+      "subtitulo": "Europa • Capital: Oslo",
+      "dicaExtra": "Lá dá para ver a Aurora Boreal brilhando no céu à noite!",
+      "dicas": [
+        "Fica bem no norte da Europa, onde faz frio e neva muito.",
+        "Lá se fala Norueguês.",
+        "Inspirou o filme Frozen e tem luzes coloridas no céu (Aurora Boreal)!",
+        "Sua capital é Oslo."
+      ],
+      "explicacao": "A Noruega é famosa pelos fiordes — montanhas lindas que encontram o mar!"
+    },
+    {
+      "id": 26,
+      "nome": "Grécia",
+      "categoria": "Bandeiras",
+      "bandeira": "gr",
+      "subtitulo": "Europa • Capital: Atenas",
+      "dicaExtra": "Onde nasceram os Jogos Olímpicos!",
+      "dicas": [
+        "Fica na Europa, cheia de ilhas com casinhas brancas e azuis.",
+        "Lá se fala Grego.",
+        "Foi o berço dos Jogos Olímpicos e das histórias de Hércules!",
+        "Sua capital é Atenas."
+      ],
+      "explicacao": "A Grécia antiga criou as Olimpíadas, o teatro e a democracia!"
+    },
+    {
+      "id": 27,
+      "nome": "Egito",
+      "categoria": "Bandeiras",
+      "bandeira": "eg",
+      "subtitulo": "África • Capital: Cairo",
+      "dicaExtra": "A terra das grandes pirâmides, da Esfinge e dos faraós!",
+      "dicas": [
+        "Fica no nordeste da África.",
+        "Lá se fala Árabe.",
+        "Tem as famosas Pirâmides de Gizé, múmias antigas e o Rio Nilo.",
+        "Sua capital é o Cairo."
+      ],
+      "explicacao": "As pirâmides do Egito têm mais de 4 mil anos e ainda estão de pé no deserto!"
+    },
+    {
+      "id": 28,
+      "nome": "África do Sul",
+      "categoria": "Bandeiras",
+      "bandeira": "za",
+      "subtitulo": "África • Capital: Pretória / Cidade do Cabo",
+      "dicaExtra": "Tem uma das bandeiras mais coloridas do mundo (6 cores)!",
+      "dicas": [
+        "Fica na pontinha sul do continente africano.",
+        "Lá se fala Inglês, Zulu e mais 9 línguas oficiais.",
+        "É famosa pelos safáris com leões, elefantes e girafas — e sediou a Copa de 2010!",
+        "Tem 3 capitais, entre elas Pretória e Cidade do Cabo."
+      ],
+      "explicacao": "A bandeira da África do Sul representa a união de todos os povos do país!"
+    },
+    {
+      "id": 29,
+      "nome": "Marrocos",
+      "categoria": "Bandeiras",
+      "bandeira": "ma",
+      "subtitulo": "África • Capital: Rabat",
+      "dicaExtra": "Tem camelos no deserto do Saara e mercados super coloridos!",
+      "dicas": [
+        "Fica no norte da África, bem pertinho da Europa.",
+        "Lá se fala Árabe e Francês.",
+        "Tem passeios de camelo no Deserto do Saara e cidades cheias de cor.",
+        "Sua capital é Rabat."
+      ],
+      "explicacao": "A bandeira do Marrocos é vermelha com uma estrela verde de cinco pontas!"
+    },
+    {
+      "id": 30,
+      "nome": "Angola",
+      "categoria": "Bandeiras",
+      "bandeira": "ao",
+      "subtitulo": "África • Capital: Luanda",
+      "dicaExtra": "País africano irmão que também fala Português!",
+      "dicas": [
+        "Fica no continente da África.",
+        "Lá também se fala Português, assim como no Brasil!",
+        "Tem praias lindas e uma música animada chamada semba.",
+        "Sua capital é Luanda."
+      ],
+      "explicacao": "Angola e Brasil compartilham a língua portuguesa e muitas palavras da nossa cultura!"
+    },
+    {
+      "id": 31,
+      "nome": "Coreia do Sul",
+      "aliases": ["coreia"],
+      "categoria": "Bandeiras",
+      "bandeira": "kr",
+      "subtitulo": "Ásia • Capital: Seul",
+      "dicaExtra": "País do K-Pop, do Taekwondo e de muita tecnologia!",
+      "dicas": [
+        "Fica no leste da Ásia.",
+        "Lá se fala Coreano.",
+        "É famosa pelo esporte Taekwondo, pelas músicas K-Pop e eletrônicos.",
+        "Sua capital é Seul."
+      ],
+      "explicacao": "O símbolo azul e vermelho no centro da bandeira representa o equilíbrio da natureza!"
+    },
+    {
+      "id": 32,
+      "nome": "Índia",
+      "categoria": "Bandeiras",
+      "bandeira": "in",
+      "subtitulo": "Ásia • Capital: Nova Délhi",
+      "dicaExtra": "País do Taj Mahal, dos tigres de Bengala e do jogo de xadrez!",
+      "dicas": [
+        "Fica na Ásia e é o país com mais moradores do mundo!",
+        "Lá se fala Hindi e Inglês.",
+        "Inventou o jogo de xadrez e tem o lindo palácio branco Taj Mahal.",
+        "Sua capital é Nova Délhi."
+      ],
+      "explicacao": "Na Índia também surgiu o sistema de números de 0 a 9 que usamos na matemática!"
+    },
+    {
+      "id": 33,
+      "nome": "Rússia",
+      "categoria": "Bandeiras",
+      "bandeira": "ru",
+      "subtitulo": "Europa / Ásia • Capital: Moscou",
+      "dicaExtra": "É o maior país do mundo inteiro em tamanho!",
+      "dicas": [
+        "É tão gigante que fica em dois continentes: Europa e Ásia!",
+        "Lá se fala Russo.",
+        "É o maior país do mundo e famoso pelas bonequinhas Matrioskas.",
+        "Sua capital é Moscou."
+      ],
+      "explicacao": "A Rússia tem 11 fusos horários diferentes porque é enorme de leste a oeste!"
+    },
+    {
+      "id": 34,
+      "nome": "Croácia",
+      "categoria": "Bandeiras",
+      "bandeira": "hr",
+      "subtitulo": "Europa • Capital: Zagreb",
+      "dicaExtra": "Tem um escudo quadriculado vermelho e branco igual à camisa da seleção!",
+      "dicas": [
+        "Fica na Europa, com praias de água azul cristalina.",
+        "Lá se fala Croata.",
+        "Sua seleção de futebol usa uma camisa quadriculada bem famosa.",
+        "Sua capital é Zagreb."
+      ],
+      "explicacao": "A Croácia tem mais de mil ilhas e é o país de origem dos cãezinhos dálmatas!"
+    },
+    {
+      "id": 35,
+      "nome": "Irlanda",
+      "categoria": "Bandeiras",
+      "bandeira": "ie",
+      "subtitulo": "Europa • Capital: Dublin",
+      "dicaExtra": "Conhecida como a Ilha Esmeralda, cheia de campos verdinhos e trevos!",
+      "dicas": [
+        "É uma ilha muito verde na Europa.",
+        "Lá se fala Inglês e Irlandês.",
+        "É famosa pelo trevo verde de três folhas e pelas lendas de duendes no fim do arco-íris!",
+        "Sua capital é Dublin."
+      ],
+      "explicacao": "A Irlanda tem a bandeira verde, branca e laranja — parecida com a da Itália, mas com laranja!"
+    },
+    {
+      "id": 36,
+      "nome": "Jamaica",
+      "categoria": "Bandeiras",
+      "bandeira": "jm",
+      "subtitulo": "América Central / Caribe • Capital: Kingston",
+      "dicaExtra": "País do corredor mais rápido do mundo, Usain Bolt, e do reggae!",
+      "dicas": [
+        "É uma ilha tropical no mar do Caribe.",
+        "Lá se fala Inglês.",
+        "É a terra do reggae e do campeão olímpico Usain Bolt.",
+        "Sua capital é Kingston."
+      ],
+      "explicacao": "A bandeira da Jamaica é a única de país no mundo que não tem vermelho, branco nem azul!"
+    },
+    {
+      "id": 37,
+      "nome": "Nova Zelândia",
+      "categoria": "Bandeiras",
+      "bandeira": "nz",
+      "subtitulo": "Oceania • Capital: Wellington",
+      "dicaExtra": "Lar do passarinho Kiwi e de paisagens cheias de montanhas verdes!",
+      "dicas": [
+        "Fica na Oceania, formada por duas grandes ilhas perto da Austrália.",
+        "Lá se fala Inglês e Maori.",
+        "Tem um passarinho fofinho que não voa chamado Kiwi.",
+        "Sua capital é Wellington."
+      ],
+      "explicacao": "A bandeira da Nova Zelândia tem 4 estrelas vermelhas com borda branca!"
+    },
+    {
+      "id": 38,
+      "nome": "Turquia",
+      "categoria": "Bandeiras",
+      "bandeira": "tr",
+      "subtitulo": "Ásia / Europa • Capital: Ancara",
+      "dicaExtra": "Famosa pelos passeios de dezenas de balões coloridos na Capadócia!",
+      "dicas": [
+        "Fica bem na divisa entre a Europa e a Ásia.",
+        "Lá se fala Turco.",
+        "É famosa pelos céus cheios de balões coloridos na Capadócia!",
+        "Sua capital é Ancara."
+      ],
+      "explicacao": "A bandeira da Turquia é vermelha com uma lua crescente e uma estrela branca!"
+    },
+    {
+      "id": 39,
+      "nome": "Finlândia",
+      "categoria": "Bandeiras",
+      "bandeira": "fi",
+      "subtitulo": "Europa • Capital: Helsinque",
+      "dicaExtra": "Dizem que é lá, na Lapônia, que fica a vila do Papai Noel!",
+      "dicas": [
+        "Fica no norte da Europa e tem milhares de lagos.",
+        "Lá se fala Finlandês.",
+        "É onde fica a vila nevada do Papai Noel e de onde veio o jogo Angry Birds!",
+        "Sua capital é Helsinque."
+      ],
+      "explicacao": "A Finlândia tem uma bandeira branca (como a neve) com uma cruz azul (como os lagos)!"
+    },
+    {
+      "id": 40,
+      "nome": "Dinamarca",
+      "categoria": "Bandeiras",
+      "bandeira": "dk",
+      "subtitulo": "Europa • Capital: Copenhague",
+      "dicaExtra": "Foi o país onde inventaram os bloquinhos de montar LEGO!",
+      "dicas": [
+        "Fica no norte da Europa.",
+        "Lá se fala Dinamarquês.",
+        "Foi nesse país que inventaram os brinquedos de montar LEGO!",
+        "Sua capital é Copenhague."
+      ],
+      "explicacao": "A bandeira da Dinamarca é uma das bandeiras mais antigas do mundo ainda em uso!"
+    },
+    {
+      "id": 41,
+      "nome": "Polônia",
+      "categoria": "Bandeiras",
+      "bandeira": "pl",
+      "subtitulo": "Europa • Capital: Varsóvia",
+      "dicaExtra": "Bandeira simples e bonita: branco em cima e vermelho embaixo!",
+      "dicas": [
+        "Fica no centro da Europa, ao lado da Alemanha.",
+        "Lá se fala Polonês.",
+        "É a terra do cientista Copérnico e do atacante Lewandowski.",
+        "Sua capital é Varsóvia."
+      ],
+      "explicacao": "A bandeira da Polônia tem duas faixas: branca em cima e vermelha embaixo!"
+    },
+    {
+      "id": 42,
+      "nome": "Ucrânia",
+      "categoria": "Bandeiras",
+      "bandeira": "ua",
+      "subtitulo": "Europa • Capital: Kiev",
+      "dicaExtra": "A bandeira representa o céu azul em cima de campos amarelos de trigo!",
+      "dicas": [
+        "Fica no leste da Europa.",
+        "Lá se fala Ucraniano.",
+        "Sua bandeira mostra o céu azul em cima dos campos amarelos de girassol e trigo.",
+        "Sua capital é Kiev."
+      ],
+      "explicacao": "Azul em cima e amarelo embaixo — uma bandeira fácil de lembrar pensando no céu e no campo!"
+    },
+    {
+      "id": 43,
+      "nome": "Arábia Saudita",
+      "aliases": ["arabia"],
+      "categoria": "Bandeiras",
+      "bandeira": "sa",
+      "subtitulo": "Ásia (Oriente Médio) • Capital: Riade",
+      "dicaExtra": "Tem uma bandeira toda verde com escrita branca e uma espada!",
+      "dicas": [
+        "Fica no Oriente Médio, na Ásia.",
+        "Lá se fala Árabe.",
+        "Tem grandes desertos de areia dourada e uma bandeira toda verde.",
+        "Sua capital é Riade."
+      ],
+      "explicacao": "A Arábia Saudita ocupa quase toda a Península Arábica!"
+    },
+    {
+      "id": 44,
+      "nome": "Catar",
+      "aliases": ["qatar"],
+      "categoria": "Bandeiras",
+      "bandeira": "qa",
+      "subtitulo": "Ásia (Oriente Médio) • Capital: Doha",
+      "dicaExtra": "Foi o país que recebeu a Copa do Mundo de futebol em 2022!",
+      "dicas": [
+        "Fica no Oriente Médio, na Ásia.",
+        "Lá se fala Árabe.",
+        "Sediou a Copa do Mundo de 2022 e sua bandeira é bordô e branca com zigue-zague.",
+        "Sua capital é Doha."
+      ],
+      "explicacao": "A bandeira do Catar tem 9 pontinhas brancas em zigue-zague!"
+    },
+    {
+      "id": 45,
+      "nome": "Equador",
+      "categoria": "Bandeiras",
+      "bandeira": "ec",
+      "subtitulo": "América do Sul • Capital: Quito",
+      "dicaExtra": "Tem o mesmo nome da linha imaginária que divide a Terra ao meio!",
+      "dicas": [
+        "Fica na América do Sul.",
+        "Lá se fala Espanhol.",
+        "Nele ficam as Ilhas Galápagos, famosas pelas tartarugas gigantes!",
+        "Sua capital é Quito."
+      ],
+      "explicacao": "O Equador ganhou esse nome porque a Linha do Equador passa bem por lá!"
+    },
+
+    {
+      "id": 101,
+      "nome": "Leão",
+      "categoria": "Animais",
+      "emoji": "🦁",
+      "subtitulo": "Mamífero • Savana Africana",
+      "dicaExtra": "O macho tem uma juba bem grande e peluda em volta da cabeça!",
+      "dicas": [
+        "Sou um animal mamífero e carnívoro que vive em grupos chamados alcateias ou bandos.",
+        "Moro principalmente nas savanas da África.",
+        "Meu rugido é tão alto que pode ser ouvido de bem longe!",
+        "Sou conhecido como o 'Rei da Selva' e tenho uma juba dourada."
+      ],
+      "explicacao": "O leão é um grande felino que dorme bastante durante o dia e caça em grupo!"
+    },
+    {
+      "id": 102,
+      "nome": "Girafa",
+      "categoria": "Animais",
+      "emoji": "🦒",
+      "subtitulo": "Mamífero • Savana Africana",
+      "dicaExtra": "Minha língua é comprida e roxinha para puxar folhas!",
+      "dicas": [
+        "Sou um animal herbívoro — adoro comer folhas fresquinhas das árvores.",
+        "Meu corpo é amarelinho cheio de manchas marrons.",
+        "Moro na África e consigo correr bem rápido mesmo sendo gigante.",
+        "Sou o animal mais alto da Terra por causa do meu pescoço compridão!"
+      ],
+      "explicacao": "A girafa pode passar de 5 metros de altura para alcançar as folhas no topo das árvores!"
+    },
+    {
+      "id": 103,
+      "nome": "Elefante",
+      "categoria": "Animais",
+      "emoji": "🐘",
+      "subtitulo": "Mamífero • Maior animal terrestre",
+      "dicaExtra": "Uso minha tromba como nariz, mão e até chuveiro!",
+      "dicas": [
+        "Sou o maior e mais pesado animal que anda na terra firme.",
+        "Tenho orelhas enormes que abano para me refrescar no calor.",
+        "Tenho ótima memória e adoro tomar banho de lama.",
+        "Tenho uma tromba comprida no meio do rosto!"
+      ],
+      "explicacao": "A tromba do elefante tem milhares de músculos — serve para respirar, beber água e pegar comida!"
+    },
+    {
+      "id": 104,
+      "nome": "Pinguim",
+      "categoria": "Animais",
+      "emoji": "🐧",
+      "subtitulo": "Ave • Regiões geladas",
+      "dicaExtra": "Parece que estou sempre vestido de fraque preto e branco!",
+      "dicas": [
+        "Sou uma ave e nasço de ovos, mas não consigo voar no céu.",
+        "Adoro comer peixinhos e mergulhar na água gelada.",
+        "Ando balançando de um lado para o outro e escorrego de barriga no gelo!",
+        "Sou preto e branco e vivo na Antártida e em mares bem frios."
+      ],
+      "explicacao": "Os pinguins são aves incríveis que usam as asas como nadadeiras super velozes!"
+    },
+    {
+      "id": 105,
+      "nome": "Golfinho",
+      "categoria": "Animais",
+      "emoji": "🐬",
+      "subtitulo": "Mamífero Aquático • Oceanos",
+      "dicaExtra": "Adoro dar saltos alegres fora d'água e conversar com assobios!",
+      "dicas": [
+        "Vivo no mar, mas NÃO sou peixe: sou um mamífero que precisa subir para respirar ar.",
+        "Sou considerado um dos animais mais inteligentes e brincalhões do oceano.",
+        "Me comunico com meus amigos usando cliques e assobios debaixo d'água.",
+        "Adoro pular sobre as ondas e acompanhar barcos!"
+      ],
+      "explicacao": "Os golfinhos respiram por um buraquinho no topo da cabeça e vivem em famílias muito unidas!"
+    },
+    {
+      "id": 106,
+      "nome": "Onça-pintada",
+      "aliases": ["onca", "onca pintada"],
+      "categoria": "Animais",
+      "emoji": "🐆",
+      "subtitulo": "Mamífero • Florestas do Brasil",
+      "dicaExtra": "Estou desenhada na nota de R$ 50 do Brasil!",
+      "dicas": [
+        "Sou o maior felino das Américas e vivo na Amazônia e no Pantanal.",
+        "Diferente de muitos gatos, eu adoro nadar nos rios!",
+        "Tenho a mordida mais forte entre todos os felinos.",
+        "Tenho o pelo dourado cheio de pintinhas pretas e apareço na nota de 50 reais."
+      ],
+      "explicacao": "A onça-pintada é um símbolo da natureza brasileira e precisa ser protegida!"
+    },
+    {
+      "id": 107,
+      "nome": "Tucano",
+      "categoria": "Animais",
+      "emoji": "🦜",
+      "subtitulo": "Ave • Florestas Brasileiras",
+      "dicaExtra": "Meu bico é enorme, leve e laranja bem chamativo!",
+      "dicas": [
+        "Sou uma ave brasileira muito colorida que vive no topo das árvores.",
+        "Adoro comer frutas e ajudo a espalhar sementes pela floresta.",
+        "Tenho penas pretas e o papo branquinho ou amarelo.",
+        "Sou famoso pelo meu bico enorme e laranja!"
+      ],
+      "explicacao": "Apesar de parecer pesado, o bico do tucano é bem levinho por dentro!"
+    },
+    {
+      "id": 108,
+      "nome": "Tartaruga",
+      "categoria": "Animais",
+      "emoji": "🐢",
+      "subtitulo": "Réptil • Terra ou Mar",
+      "dicaExtra": "Levo a minha casinha dura nas costas para todo lugar!",
+      "dicas": [
+        "Sou um réptil que nasce de ovos escondidos na areia ou na terra.",
+        "Posso viver muitos e muitos anos — até mais de 100 anos!",
+        "Na terra eu ando bem devagarinho, mas no mar eu nado super bem.",
+        "Tenho um casco bem duro nas costas onde posso me proteger!"
+      ],
+      "explicacao": "O casco da tartaruga faz parte do esqueleto dela e a protege de predadores!"
+    },
+    {
+      "id": 109,
+      "nome": "Abelha",
+      "categoria": "Animais",
+      "emoji": "🐝",
+      "subtitulo": "Inseto • Colmeia",
+      "dicaExtra": "Faço 'bzzzz' enquanto voo de flor em flor!",
+      "dicas": [
+        "Sou um inseto pequenininho com listras pretas e amarelas.",
+        "Vivo em uma casa cheia de buraquinhos de 6 lados chamada colmeia.",
+        "Ajudo as flores a virarem frutas levando o pólen pelo ar.",
+        "Produzo um alimento bem docinho e dourado chamado mel!"
+      ],
+      "explicacao": "As abelhas são super importantes para a natureza porque polinizam flores e árvores frutíferas!"
+    },
+    {
+      "id": 110,
+      "nome": "Canguru",
+      "categoria": "Animais",
+      "emoji": "🦘",
+      "subtitulo": "Mamífero • Austrália",
+      "dicaExtra": "Me locomovo dando saltos gigantes com minhas patas traseiras!",
+      "dicas": [
+        "Sou um mamífero herbívoro que mora lá na Austrália.",
+        "Tenho uma cauda comprida e forte que me ajuda a manter o equilíbrio.",
+        "Em vez de caminhar normal, eu vou pulando bem alto e bem longe!",
+        "A mamãe tem uma bolsa na barriga onde carrega o filhotinho!"
+      ],
+      "explicacao": "O canguru é um marsupial — seus filhotes crescem quentinhos na bolsa da mamãe!"
+    },
+    {
+      "id": 111,
+      "nome": "Baleia-azul",
+      "aliases": ["baleia"],
+      "categoria": "Animais",
+      "emoji": "🐳",
+      "subtitulo": "Mamífero Marinho • Oceanos",
+      "dicaExtra": "Solto um jato de água para cima quando respiro no oceano!",
+      "dicas": [
+        "Vivo nos oceanos do planeta Terra, mas sou um mamífero.",
+        "Mesmo sendo gigantesca, eu como criaturinhas bem pequenininhas chamadas krill.",
+        "Meu coração é quase do tamanho de um carro pequeno!",
+        "Sou o maior animal que já existiu na história da Terra!"
+      ],
+      "explicacao": "A baleia-azul é maior que qualquer dinossauro que já caminhou sobre a Terra!"
+    },
+    {
+      "id": 112,
+      "nome": "Borboleta",
+      "categoria": "Animais",
+      "emoji": "🦋",
+      "subtitulo": "Inseto • Jardins e Florestas",
+      "dicaExtra": "Antes de ganhar asas coloridas, eu era uma lagartinha!",
+      "dicas": [
+        "Sou um inseto bem leve que adora passear nos jardins.",
+        "Bebo o néctar docinho das flores usando uma trombinha enrolada.",
+        "Passo por uma transformação mágica dentro de um casulo (metamorfose).",
+        "Começo minha vida como lagarta e depois viro um inseto com asas coloridas!"
+      ],
+      "explicacao": "A transformação de lagarta em borboleta se chama metamorfose!"
+    },
+    {
+      "id": 113,
+      "nome": "Coruja",
+      "categoria": "Animais",
+      "emoji": "🦉",
+      "subtitulo": "Ave Noturna • Símbolo da Sabedoria",
+      "dicaExtra": "Consigo virar minha cabeça quase toda para trás!",
+      "dicas": [
+        "Sou uma ave que dorme de dia e fica bem acordada à noite.",
+        "Tenho olhos redondos enormes que enxergam muito bem no escuro.",
+        "Voo sem fazer quase nenhum barulho e consigo girar muito o pescoço.",
+        "Sou conhecida como o símbolo da sabedoria e faço 'u-huu'!"
+      ],
+      "explicacao": "As penas especiais da coruja deixam seu voo silencioso durante a noite!"
+    },
+    {
+      "id": 114,
+      "nome": "Urso Panda",
+      "aliases": ["panda"],
+      "categoria": "Animais",
+      "emoji": "🐼",
+      "subtitulo": "Mamífero • Florestas da China",
+      "dicaExtra": "Passo quase o dia todo comendo bambu!",
+      "dicas": [
+        "Sou um urso bem fofinho que mora nas montanhas da China.",
+        "Sou peludinho, branquinho com orelhas, braços e manchas pretas nos olhos.",
+        "Adoro rolar no chão e escalar árvores.",
+        "Minha comida favorita no mundo inteiro é bambu!"
+      ],
+      "explicacao": "Um urso panda pode comer mais de 10 quilos de bambu fresquinho em um só dia!"
+    },
+
+    {
+      "id": 201,
+      "nome": "Planeta Terra",
+      "aliases": ["terra"],
+      "categoria": "Planetas",
+      "emoji": "🌍",
+      "subtitulo": "Sistema Solar • 3º planeta a partir do Sol",
+      "dicaExtra": "É o único planeta conhecido que tem oceanos, florestas e gente morando!",
+      "dicas": [
+        "Sou o terceiro planeta a partir do Sol.",
+        "Tenho uma companheira que gira ao meu redor chamada Lua.",
+        "Visto do espaço, pareço uma bola azul por causa de tanta água!",
+        "Sou o planeta onde você, sua família e todos os animais moram!"
+      ],
+      "explicacao": "A Terra tem água líquida, ar para respirar e a temperatura certinha para a vida!"
+    },
+    {
+      "id": 202,
+      "nome": "Marte",
+      "aliases": ["planeta marte"],
+      "categoria": "Planetas",
+      "emoji": "🔴",
+      "subtitulo": "Sistema Solar • 4º planeta a partir do Sol",
+      "dicaExtra": "Já mandaram robôs com rodinhas (rovers) para passear no meu chão!",
+      "dicas": [
+        "Sou o quarto planeta a partir do Sol, vizinho da Terra.",
+        "Tenho o maior vulcão de todo o Sistema Solar (o Monte Olimpo).",
+        "Robôs cientistas da NASA já pousaram em mim para tirar fotos.",
+        "Sou famoso pelo apelido de 'Planeta Vermelho'!"
+      ],
+      "explicacao": "Marte parece vermelho porque sua poeira é cheia de ferro enferrujado!"
+    },
+    {
+      "id": 203,
+      "nome": "Saturno",
+      "aliases": ["planeta saturno"],
+      "categoria": "Planetas",
+      "emoji": "🪐",
+      "subtitulo": "Sistema Solar • 6º planeta a partir do Sol",
+      "dicaExtra": "Sou o planeta mais estiloso do espaço com meus anéis brilhantes!",
+      "dicas": [
+        "Sou o segundo maior planeta do Sistema Solar e sou feito de gás.",
+        "Sou tão levinho para o meu tamanho que dizem que eu boiaria numa piscina gigante!",
+        "Tenho dezenas de luas girando ao meu redor.",
+        "Sou super famoso pelos meus enormes anéis brilhantes de gelo e poeira!"
+      ],
+      "explicacao": "Os anéis de Saturno são tão grandes que podem ser vistos até com um telescópio pequeno!"
+    },
+    {
+      "id": 204,
+      "nome": "Júpiter",
+      "aliases": ["jupiter", "planeta jupiter"],
+      "categoria": "Planetas",
+      "emoji": "🟠",
+      "subtitulo": "Sistema Solar • 5º planeta a partir do Sol",
+      "dicaExtra": "Tenho uma tempestade gigante chamada Grande Mancha Vermelha!",
+      "dicas": [
+        "Sou o quinto planeta a partir do Sol e sou um gigante gasoso.",
+        "Tenho listras coloridas de nuvens e uma tempestade gigante que dura séculos.",
+        "Caberiam mais de 1.300 planetas Terra dentro de mim!",
+        "Sou o MAIOR planeta de todo o Sistema Solar!"
+      ],
+      "explicacao": "Júpiter é o gigante do nosso Sistema Solar e gira super rápido — um dia lá dura só 10 horas!"
+    },
+    {
+      "id": 205,
+      "nome": "Mercúrio",
+      "aliases": ["mercurio", "planeta mercurio"],
+      "categoria": "Planetas",
+      "emoji": "🪨",
+      "subtitulo": "Sistema Solar • 1º planeta a partir do Sol",
+      "dicaExtra": "Sou o menor planeta e o mais rapidinho dando voltas no Sol!",
+      "dicas": [
+        "Sou um planeta rochoso cheio de crateras, bem parecido com a Lua.",
+        "Sou o menor planeta de todo o Sistema Solar.",
+        "Faço minha volta ao redor do Sol em apenas 88 dias!",
+        "Sou o planeta mais pertinho do Sol!"
+      ],
+      "explicacao": "Mercúrio é o primeiro da fila do Sistema Solar e faz muito calor de dia e muito frio à noite!"
+    },
+    {
+      "id": 206,
+      "nome": "Sol",
+      "aliases": ["o sol"],
+      "categoria": "Planetas",
+      "emoji": "☀️",
+      "subtitulo": "Nossa Estrela • Centro do Sistema Solar",
+      "dicaExtra": "Não sou planeta — sou a estrela grandona que dá luz e calor!",
+      "dicas": [
+        "Fico bem no centro do Sistema Solar e todos os planetas giram ao meu redor.",
+        "Sou uma bola gigante de gás muito quente e brilhante.",
+        "Ajudo as plantas a fazerem fotossíntese e deixo o dia claro.",
+        "Sou a estrela que nasce todo dia de manhã e aquece a Terra!"
+      ],
+      "explicacao": "O Sol é uma estrela! Ele parece gigante porque está muito mais perto de nós do que as outras estrelas."
+    },
+    {
+      "id": 207,
+      "nome": "Lua",
+      "aliases": ["a lua"],
+      "categoria": "Planetas",
+      "emoji": "🌙",
+      "subtitulo": "Satélite Natural da Terra",
+      "dicaExtra": "Tenho 4 fases principais: Nova, Crescente, Cheia e Minguante!",
+      "dicas": [
+        "Giro ao redor do planeta Terra e brilho no céu da noite.",
+        "Não tenho luz própria — eu reflito a luz do Sol como um espelho!",
+        "Os astronautas da missão Apollo já pisaram no meu chão em 1969.",
+        "Às vezes pareço uma bola cheia e às vezes pareço uma bananinha no céu!"
+      ],
+      "explicacao": "A Lua é o nosso satélite natural e ajuda a controlar as marés dos oceanos!"
+    },
+    {
+      "id": 208,
+      "nome": "Netuno",
+      "aliases": ["planeta netuno"],
+      "categoria": "Planetas",
+      "emoji": "🔵",
+      "subtitulo": "Sistema Solar • 8º planeta a partir do Sol",
+      "dicaExtra": "Sou azul escuro, super gelado e tenho os ventos mais fortes!",
+      "dicas": [
+        "Sou um gigante de gelo de cor azul bem forte.",
+        "Tenho os ventos mais rápidos e furiosos do Sistema Solar.",
+        "Levo 165 anos da Terra para dar apenas uma volta ao redor do Sol!",
+        "Sou o oitavo e mais distante planeta do Sistema Solar!"
+      ],
+      "explicacao": "Netuno está tão longe do Sol que lá faz um frio congelante o tempo todo!"
+    },
+
+    {
+      "id": 301,
+      "nome": "Bombeiro",
+      "aliases": ["bombeira"],
+      "categoria": "Profissões",
+      "emoji": "🧑‍🚒",
+      "subtitulo": "Profissão • Salvamento e Proteção",
+      "dicaExtra": "Ando em um caminhão vermelho com escada gigante e sirene!",
+      "dicas": [
+        "Uso capacete e roupa especial bem resistente ao calor.",
+        "Ajudo a resgatar pessoas e até gatinhos presos em lugares altos!",
+        "Dirijo um caminhão vermelho com sirene e mangueira d'água.",
+        "Meu trabalho principal é apagar incêndios e salvar vidas!"
+      ],
+      "explicacao": "Os bombeiros trabalham dia e noite para proteger a cidade e ajudar quem precisa!"
+    },
+    {
+      "id": 302,
+      "nome": "Astronauta",
+      "categoria": "Profissões",
+      "emoji": "👨‍🚀",
+      "subtitulo": "Profissão • Exploração Espacial",
+      "dicaExtra": "Viajo em foguetes e flutuo sem gravidade no espaço!",
+      "dicas": [
+        "Estudo muito ciências, matemática e treino bastante o corpo.",
+        "Uso um traje branco especial com capacete para respirar lá fora.",
+        "Viajo dentro de foguetes gigantes que sobem até as estrelas.",
+        "Trabalho na Estação Espacial flutuando no espaço!"
+      ],
+      "explicacao": "Os astronautas fazem experimentos científicos no espaço para descobrirmos mais sobre o universo!"
+    },
+    {
+      "id": 303,
+      "nome": "Professor",
+      "aliases": ["professora"],
+      "categoria": "Profissões",
+      "emoji": "👩‍🏫",
+      "subtitulo": "Profissão • Educação",
+      "dicaExtra": "Trabalho na sala de aula com lousa, livros e alunos curiosos!",
+      "dicas": [
+        "Trabalho em escolas, sempre rodeado de livros e cadernos.",
+        "Adoro responder perguntas curiosas e inventar atividades legais.",
+        "Uso a lousa, jogos e histórias para explicar coisas novas.",
+        "Ajudo as crianças a aprender a ler, escrever e fazer contas!"
+      ],
+      "explicacao": "Os professores são essenciais porque ajudam a formar todas as outras profissões!"
+    },
+    {
+      "id": 304,
+      "nome": "Veterinário",
+      "aliases": ["veterinaria", "veterinario"],
+      "categoria": "Profissões",
+      "emoji": "🩺",
+      "subtitulo": "Profissão • Saúde dos Animais",
+      "dicaExtra": "Sou o médico dos cachorros, gatos e de todos os bichinhos!",
+      "dicas": [
+        "Uso jaleco branco e estetoscópio para ouvir o coração.",
+        "Dou vacinas e remédios para manter meus pacientes bem saudáveis.",
+        "Meus pacientes latem, miam, voam ou nadam!",
+        "Sou o médico que cuida da saúde dos animais!"
+      ],
+      "explicacao": "O médico veterinário cuida tanto dos pets de casa quanto dos animais da natureza!"
+    },
+    {
+      "id": 305,
+      "nome": "Dentista",
+      "categoria": "Profissões",
+      "emoji": "🦷",
+      "subtitulo": "Profissão • Saúde Bucal",
+      "dicaExtra": "Sempre lembro as crianças de escovar bem os dentes e passar fio dental!",
+      "dicas": [
+        "Trabalho em um consultório com uma cadeira que deita para trás.",
+        "Uso um espelhinho bem pequeno e uma luz forte.",
+        "Adoro ver sorrisos limpinhos e sem nenhuma cárie!",
+        "Sou o profissional que cuida dos dentes e da boca!"
+      ],
+      "explicacao": "Visitar o dentista e escovar os dentes todo dia mantém o sorriso forte e saudável!"
+    },
+    {
+      "id": 306,
+      "nome": "Cozinheiro",
+      "aliases": ["chef", "cozinheira", "chef de cozinha"],
+      "categoria": "Profissões",
+      "emoji": "👨‍🍳",
+      "subtitulo": "Profissão • Gastronomia",
+      "dicaExtra": "Uso avental, chapéu alto e preparo receitas deliciosas!",
+      "dicas": [
+        "Trabalho rodeado de panelas, colheres e temperos cheirosos.",
+        "Misturo ingredientes diferentes seguindo receitas criativas.",
+        "Costumo usar avental e, às vezes, um chapéu branco bem alto.",
+        "Preparo comidas deliciosas em restaurantes e cozinhas!"
+      ],
+      "explicacao": "Cozinheiros e chefs usam criatividade (e até matemática nas medidas!) para fazer pratos gostosos!"
+    },
+    {
+      "id": 307,
+      "nome": "Piloto de Avião",
+      "aliases": ["piloto", "aviador"],
+      "categoria": "Profissões",
+      "emoji": "🧑‍✈️",
+      "subtitulo": "Profissão • Aviação",
+      "dicaExtra": "Fico lá na cabine cheia de botões levando passageiros pelos céus!",
+      "dicas": [
+        "Trabalho lá no alto, acima das nuvens fofinhas.",
+        "Fico numa cabine cheia de telas, mapas e botões brilhantes.",
+        "Decolo e pouso em pistas enormes de aeroportos.",
+        "Conduzo aviões levando pessoas e cargas pelo mundo todo!"
+      ],
+      "explicacao": "O piloto precisa conhecer mapas, o clima e falar inglês para viajar por todos os países!"
+    },
+
+    {
+      "id": 401,
+      "nome": "Bússola",
+      "aliases": ["bussola"],
+      "categoria": "Objetos & Personagens",
+      "emoji": "🧭",
+      "subtitulo": "Objeto • Orientação",
+      "dicaExtra": "Minha agulha mágica sempre aponta para o Norte!",
+      "dicas": [
+        "Sou um objeto redondinho muito usado por exploradores e piratas.",
+        "Tenho as letras N, S, L e O marcadas no meu visor.",
+        "Funciono graças ao magnetismo do planeta Terra.",
+        "Minha agulha aponta sempre para o Norte para ninguém se perder!"
+      ],
+      "explicacao": "A bússola foi inventada na China antiga e ajudou navegadores a descobrir o mundo!"
+    },
+    {
+      "id": 402,
+      "nome": "Relógio",
+      "aliases": ["relogio"],
+      "categoria": "Objetos & Personagens",
+      "emoji": "⏰",
+      "subtitulo": "Objeto • Medida de Tempo",
+      "dicaExtra": "Faço 'tic-tac' e mostro as horas e os minutos!",
+      "dicas": [
+        "Posso ficar na parede, no pulso ou do lado da cama.",
+        "Alguns modelos têm números de 1 a 12 em círculo.",
+        "Tenho um ponteiro pequeno e um ponteiro grande que não param de girar.",
+        "Sirvo para mostrar exatamente que horas são!"
+      ],
+      "explicacao": "O relógio ajuda a organizar a nossa rotina: hora de acordar, estudar, brincar e dormir!"
+    },
+    {
+      "id": 403,
+      "nome": "Bicicleta",
+      "aliases": ["bike"],
+      "categoria": "Objetos & Personagens",
+      "emoji": "🚲",
+      "subtitulo": "Objeto • Transporte Sustentável",
+      "dicaExtra": "Tenho duas rodas, guidão e só ando quando você pedala!",
+      "dicas": [
+        "Sou um meio de transporte que NÃO polui o ar!",
+        "Para me usar com segurança, é legal colocar capacete.",
+        "Tenho guidão, corrente, freios e dois pedais.",
+        "Tenho duas rodas e ando com a força das suas pernas!"
+      ],
+      "explicacao": "Andar de bicicleta faz super bem para a saúde e ainda ajuda a cuidar do meio ambiente!"
+    },
+    {
+      "id": 404,
+      "nome": "Livro",
+      "categoria": "Objetos & Personagens",
+      "emoji": "📖",
+      "subtitulo": "Objeto • Leitura e Imaginação",
+      "dicaExtra": "Tenho capa, páginas e posso te levar para qualquer aventura!",
+      "dicas": [
+        "Você me encontra em casa, na mochila e na biblioteca da escola.",
+        "Tenho capa colorida e muitas folhas cheias de palavras e desenhos.",
+        "Não preciso de pilha nem tomada para funcionar!",
+        "Quando você me abre e lê, viaja para histórias incríveis!"
+      ],
+      "explicacao": "Ler livros deixa a imaginação voar longe e ensina palavras novas todos os dias!"
+    },
+    {
+      "id": 405,
+      "nome": "Saci-Pererê",
+      "aliases": ["saci", "saci perere"],
+      "categoria": "Objetos & Personagens",
+      "emoji": "🌪️",
+      "subtitulo": "Personagem • Folclore Brasileiro",
+      "dicaExtra": "Apareço num redemoinho de vento usando meu gorro vermelho!",
+      "dicas": [
+        "Sou um personagem muito famoso do folclore brasileiro.",
+        "Adoro fazer brincadeiras e esconder objetos pela casa.",
+        "Viajo girando bem rápido dentro de um redemoinho de vento!",
+        "Pulo de uma perna só e uso um gorrinho vermelho mágico!"
+      ],
+      "explicacao": "O Saci-Pererê é um dos personagens mais queridos das lendas e histórias do Brasil!"
+    },
+    {
+      "id": 406,
+      "nome": "Arco-íris",
+      "aliases": ["arco iris"],
+      "categoria": "Objetos & Personagens",
+      "emoji": "🌈",
+      "subtitulo": "Fenômeno da Natureza • 7 Cores",
+      "dicaExtra": "Apareço no céu quando tem Sol e chuva ao mesmo tempo!",
+      "dicas": [
+        "Apareço bem alto no céu, mas ninguém consegue tocar em mim.",
+        "Só apareço quando a luz do Sol atravessa gotinhas de chuva.",
+        "Tenho o formato de uma ponte curva bem gigante no céu.",
+        "Sou formado por 7 cores maravilhosas!"
+      ],
+      "explicacao": "A luz branca do Sol na verdade mistura todas as cores — as gotinhas de chuva separam elas no arco-íris!"
+    }
+  ]
+}
