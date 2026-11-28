@@ -9,6 +9,8 @@ interface QuestionCardProps {
   revealed: boolean;
   isSpeaking?: boolean;
   onSelectOption?: (option: OptionKey) => void;
+  /** 1º clique marca a opção; o 2º clique na mesma opção confirma (onSelectOption). */
+  onFocusOption?: (index: number) => void;
   onReplayAudio?: () => void;
   hideOptions?: boolean;
 }
@@ -38,6 +40,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   revealed,
   isSpeaking,
   onSelectOption,
+  onFocusOption,
   onReplayAudio,
   hideOptions = false,
 }) => {
@@ -122,12 +125,15 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   key={key}
                   type="button"
                   disabled={revealed}
-                  onClick={() => onSelectOption?.(key)}
+                  onClick={() => {
+                    if (isFocused || !onFocusOption) onSelectOption?.(key);
+                    else onFocusOption(idx);
+                  }}
                   className={`quiz-option-row ${stateClass}`}
                 >
                   <span className="quiz-option-letter">{key}</span>
                   <span className="quiz-option-text">{question.opcoes[key]}</span>
-                  {isFocused && <span className="quiz-option-confirm-pill">CONFIRMAR</span>}
+                  {isFocused && <span className="quiz-option-confirm-pill">CONFIRMAR?</span>}
                 </button>
               );
             })}

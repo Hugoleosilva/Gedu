@@ -99,7 +99,7 @@ export const BoardMode: React.FC<BoardModeProps> = ({
 
   const [activeQuestion, setActiveQuestion] = useState<Question | null>(null);
   const [selectedOption, setSelectedOption] = useState<OptionKey | null>(null);
-  const [focusedOptIndex, setFocusedOptIndex] = useState(0);
+  const [focusedOptIndex, setFocusedOptIndex] = useState(-1); // -1 = nenhuma opção marcada ainda
   const [wasCorrect, setWasCorrect] = useState<boolean | null>(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [winnerIndex, setWinnerIndex] = useState<number | null>(null);
@@ -143,7 +143,7 @@ export const BoardMode: React.FC<BoardModeProps> = ({
 
       setActiveQuestion(card);
       setSelectedOption(null);
-      setFocusedOptIndex(0);
+      setFocusedOptIndex(-1);
       setWasCorrect(null);
       setPhase('question');
       soundEngine.playCardFlip();
@@ -380,10 +380,10 @@ export const BoardMode: React.FC<BoardModeProps> = ({
     }
 
     if (phase === 'question') {
-      if (action === 'UP' || action === 'LEFT') setFocusedOptIndex((i) => (i + 3) % 4);
-      else if (action === 'DOWN' || action === 'RIGHT') setFocusedOptIndex((i) => (i + 1) % 4);
+      if (action === 'UP' || action === 'LEFT') setFocusedOptIndex((i) => (i < 0 ? 3 : (i + 3) % 4));
+      else if (action === 'DOWN' || action === 'RIGHT') setFocusedOptIndex((i) => (i < 0 ? 0 : (i + 1) % 4));
       else if (action === 'BUZZ' || action === 'START') {
-        handleConfirmAnswer(OPTION_KEYS[focusedOptIndex]);
+        if (focusedOptIndex >= 0) handleConfirmAnswer(OPTION_KEYS[focusedOptIndex]);
       }
     }
   }, [
@@ -420,13 +420,13 @@ export const BoardMode: React.FC<BoardModeProps> = ({
       } else if (phase === 'question') {
         if (key === 'arrowup' || key === 'arrowleft') {
           e.preventDefault();
-          setFocusedOptIndex((i) => (i + 3) % 4);
+          setFocusedOptIndex((i) => (i < 0 ? 3 : (i + 3) % 4));
         } else if (key === 'arrowdown' || key === 'arrowright') {
           e.preventDefault();
-          setFocusedOptIndex((i) => (i + 1) % 4);
+          setFocusedOptIndex((i) => (i < 0 ? 0 : (i + 1) % 4));
         } else if (key === 'enter') {
           e.preventDefault();
-          handleConfirmAnswer(OPTION_KEYS[focusedOptIndex]);
+          if (focusedOptIndex >= 0) handleConfirmAnswer(OPTION_KEYS[focusedOptIndex]);
         }
       }
     };
@@ -910,6 +910,7 @@ export const BoardMode: React.FC<BoardModeProps> = ({
               revealed={phase === 'result'}
               isSpeaking={isSpeaking}
               onSelectOption={(opt) => handleConfirmAnswer(opt)}
+              onFocusOption={setFocusedOptIndex}
               onReplayAudio={() =>
                 soundEngine.speakQuestion(
                   activeQuestion.pergunta,

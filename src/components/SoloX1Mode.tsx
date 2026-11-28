@@ -86,7 +86,7 @@ export const SoloX1Mode: React.FC<SoloX1ModeProps> = ({
 
   const [currentQuestion, setCurrentQuestion] = useState<Question | null>(null);
   const [selectedOption, setSelectedOption] = useState<OptionKey | null>(null);
-  const [focusedIndex, setFocusedIndex] = useState(0);
+  const [focusedIndex, setFocusedIndex] = useState(-1); // -1 = nenhuma opção marcada ainda
   const [wasCorrect, setWasCorrect] = useState<boolean | null>(null);
   const [feedbackBanner, setFeedbackBanner] = useState('');
   const [isSpeaking, setIsSpeaking] = useState(false);
@@ -227,7 +227,7 @@ export const SoloX1Mode: React.FC<SoloX1ModeProps> = ({
 
     setCurrentQuestion(card);
     setSelectedOption(null);
-    setFocusedIndex(0);
+    setFocusedIndex(-1);
     setWasCorrect(null);
     setFeedbackBanner('');
     setHeardText('');
@@ -286,9 +286,9 @@ export const SoloX1Mode: React.FC<SoloX1ModeProps> = ({
     if (phase === 'ready' && (action === 'BUZZ' || action === 'START')) {
       nextRound();
     } else if (phase === 'question') {
-      if (action === 'UP' || action === 'LEFT') setFocusedIndex((i) => (i + 3) % 4);
-      else if (action === 'DOWN' || action === 'RIGHT') setFocusedIndex((i) => (i + 1) % 4);
-      else if (action === 'BUZZ' || action === 'START') handleConfirm(OPTION_KEYS[focusedIndex]);
+      if (action === 'UP' || action === 'LEFT') setFocusedIndex((i) => (i < 0 ? 3 : (i + 3) % 4));
+      else if (action === 'DOWN' || action === 'RIGHT') setFocusedIndex((i) => (i < 0 ? 0 : (i + 1) % 4));
+      else if ((action === 'BUZZ' || action === 'START') && focusedIndex >= 0) handleConfirm(OPTION_KEYS[focusedIndex]);
     } else if (phase === 'gameover' && (action === 'BUZZ' || action === 'START')) {
       handleRestart();
     }
@@ -306,13 +306,13 @@ export const SoloX1Mode: React.FC<SoloX1ModeProps> = ({
       } else if (phase === 'question') {
         if (key === 'arrowup' || key === 'arrowleft') {
           e.preventDefault();
-          setFocusedIndex((i) => (i + 3) % 4);
+          setFocusedIndex((i) => (i < 0 ? 3 : (i + 3) % 4));
         } else if (key === 'arrowdown' || key === 'arrowright') {
           e.preventDefault();
-          setFocusedIndex((i) => (i + 1) % 4);
+          setFocusedIndex((i) => (i < 0 ? 0 : (i + 1) % 4));
         } else if (key === 'enter') {
           e.preventDefault();
-          handleConfirm(OPTION_KEYS[focusedIndex]);
+          if (focusedIndex >= 0) handleConfirm(OPTION_KEYS[focusedIndex]);
         }
       } else if (phase === 'gameover' && key === 'enter') {
         e.preventDefault();
@@ -455,6 +455,7 @@ export const SoloX1Mode: React.FC<SoloX1ModeProps> = ({
               revealed={phase === 'result'}
               isSpeaking={isSpeaking}
               onSelectOption={(opt) => handleConfirm(opt)}
+              onFocusOption={setFocusedIndex}
               onReplayAudio={() =>
                 soundEngine.speakQuestion(
                   currentQuestion.pergunta,
