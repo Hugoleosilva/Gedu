@@ -345,6 +345,20 @@ textarea {
   gap: 7px;
 }
 
+/* Seletor de ano escolar do Inglês (1º / 2º / Ambos) */
+.english-year-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(236, 72, 153, 0.14);
+  border: 1.5px solid rgba(236, 72, 153, 0.45);
+  width: fit-content;
+}
+
 .theme-select-chip {
   display: flex;
   align-items: center;

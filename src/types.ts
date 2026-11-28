@@ -15,6 +15,18 @@ export interface Question {
   explicacao: string;
   bandeira?: string; // Código ISO-2 (ex: "br", "jp") para mostrar a bandeira real PNG na carta
   audio?: string;
+  ano?: SchoolYear; // Ano escolar do conteúdo (usado no Inglês: 1º ou 2º ano)
+}
+
+export type SchoolYear = 1 | 2;
+export type EnglishYearFilter = 'todos' | SchoolYear;
+
+export const ENGLISH_THEME_ID: ThemeId = 5;
+
+/** Remove do Inglês as cartas que não são do ano escolhido (os outros temas não mudam). */
+export function filterByEnglishYear(questions: Question[], year: EnglishYearFilter): Question[] {
+  if (year === 'todos') return questions;
+  return questions.filter((q) => q.tema !== ENGLISH_THEME_ID || q.ano === year);
 }
 
 export interface QuestionBank {

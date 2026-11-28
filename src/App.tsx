@@ -5,6 +5,8 @@ import {
   DescubraMeBank,
   DescubraMeItem,
   DifficultyFilter,
+  EnglishYearFilter,
+  filterByEnglishYear,
   GameMode,
   InputMode,
   PLAYER_PRESETS,
@@ -27,6 +29,18 @@ import { CardsManager } from './components/CardsManager';
 const CUSTOM_CARDS_KEY = 'gedu_custom_cards_v1';
 const SAVED_PLAYERS_KEY = 'gedu_players_v1';
 const SAVED_THEMES_KEY = 'gedu_selected_themes_v1';
+const SAVED_ENGLISH_YEAR_KEY = 'gedu_english_year_v1';
+
+function loadSavedEnglishYear(): EnglishYearFilter {
+  try {
+    const raw = localStorage.getItem(SAVED_ENGLISH_YEAR_KEY);
+    if (raw === '1') return 1;
+    if (raw === '2') return 2;
+  } catch {
+    // ignore
+  }
+  return 'todos';
+}
 
 const DEFAULT_PLAYERS: PlayerConfig[] = [
   { ...PLAYER_PRESETS[0], name: 'Jogador 1', gamepadIndex: 0, avatarDataUrl: null },
@@ -93,6 +107,7 @@ export default function App() {
   const [inputMode, setInputMode] = useState<InputMode>('joystick');
   const [selectedThemes, setSelectedThemes] = useState<ThemeId[]>(loadSavedThemes);
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('misto');
+  const [englishYear, setEnglishYear] = useState<EnglishYearFilter>(loadSavedEnglishYear);
   const [x1TargetScore, setX1TargetScore] = useState<10 | 15 | 20>(10);
   const [x1ChallengesEnabled, setX1ChallengesEnabled] = useState<boolean>(true);
   const [descubraTargetScore, setDescubraTargetScore] = useState<15 | 25 | 40>(25);
@@ -134,6 +149,14 @@ export default function App() {
       // ignore
     }
   }, [selectedThemes]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SAVED_ENGLISH_YEAR_KEY, String(englishYear));
+    } catch {
+      // ignore
+    }
+  }, [englishYear]);
 
   useEffect(() => {
     let active = true;
@@ -245,9 +268,15 @@ export default function App() {
     setQuestions(defaultQuestions);
   };
 
+  // Cartas jogáveis: no Inglês, só as do ano escolhido (1º, 2º ou ambos)
+  const playableQuestions = useMemo(
+    () => filterByEnglishYear(questions, englishYear),
+    [questions, englishYear]
+  );
+
   const matchQuestions = useMemo(
-    () => filterQuestionsByMatch(questions, selectedThemes, difficulty),
-    [questions, selectedThemes, difficulty]
+    () => filterQuestionsByMatch(playableQuestions, selectedThemes, difficulty),
+    [playableQuestions, selectedThemes, difficulty]
   );
 
   const filteredDescubraItems = useMemo(() => {
@@ -289,7 +318,7 @@ export default function App() {
     return (
       <BoardMode
         questions={matchQuestions}
-        allQuestions={questions}
+        allQuestions={playableQuestions}
         selectedThemes={selectedThemes}
         difficulty={difficulty}
         players={boardPlayers}
@@ -334,7 +363,7 @@ export default function App() {
     return (
       <BuzzerMode
         questions={matchQuestions}
-        allQuestions={questions}
+        allQuestions={playableQuestions}
         selectedThemes={selectedThemes}
         difficulty={difficulty}
         players={x1Players}
@@ -379,7 +408,7 @@ export default function App() {
     return (
       <SoloX1Mode
         questions={matchQuestions}
-        allQuestions={questions}
+        allQuestions={playableQuestions}
         difficulty={difficulty}
         player={soloPlayer}
         inputMode={inputMode}
@@ -410,7 +439,10 @@ export default function App() {
 
   return (
     <MenuScreen
-      questions={questions}
+      questions={playableQuestions}
+      totalCardsCount={questions.length}
+      englishYear={englishYear}
+      onEnglishYearChange={setEnglishYear}
       descubraCount={descubraItems.length}
       descubraFlagsCount={descubraFlagsCount}
       descubraWhoCount={descubraWhoCount}

@@ -66,6 +66,7 @@ Formato exato:
 Regras importantes:
 - Linguagem simples, alegre e acolhedora para uma criança de 7 anos ler na TV.
 - Frases curtas e diretas (sem pegadinhas confusas).
+- Nas cartas de Inglês (tema 5), inclua "ano": 1 ou "ano": 2 conforme o ano escolar do conteúdo.
 - Sempre incluir o campo "explicacao" (1 frase carinhosa explicando por que a resposta está certa).
 - Gere pelo menos 15 cartas cobrindo todos os pontos importantes da prova / capítulo enviado!`;
 
@@ -144,6 +145,7 @@ export const CardsManager: React.FC<CardsManagerProps> = ({
             ? String(item.explicacao).trim()
             : `Muito bem! A resposta certa é ${String(item.opcoes[correta as 'A' | 'B' | 'C' | 'D']).trim()}.`,
           bandeira: item.bandeira ? String(item.bandeira).toLowerCase().trim() : undefined,
+          ano: Number(item.ano) === 1 || Number(item.ano) === 2 ? (Number(item.ano) as 1 | 2) : undefined,
         };
       });
 

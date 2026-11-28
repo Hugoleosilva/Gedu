@@ -28,6 +28,8 @@ import {
   DIFFICULTY_META,
   DescubraFilter,
   DifficultyFilter,
+  ENGLISH_THEME_ID,
+  EnglishYearFilter,
   InputMode,
   PlayerConfig,
   Question,
@@ -42,6 +44,9 @@ import { PlayerAvatar, resizeAvatarFile } from './PlayerAvatar';
 
 interface MenuScreenProps {
   questions: Question[];
+  totalCardsCount: number;
+  englishYear: EnglishYearFilter;
+  onEnglishYearChange: (year: EnglishYearFilter) => void;
   descubraCount: number;
   descubraFlagsCount: number;
   descubraWhoCount: number;
@@ -86,6 +91,9 @@ interface MenuScreenProps {
 
 export const MenuScreen: React.FC<MenuScreenProps> = ({
   questions,
+  totalCardsCount,
+  englishYear,
+  onEnglishYearChange,
   descubraCount,
   descubraFlagsCount,
   descubraWhoCount,
@@ -218,7 +226,7 @@ export const MenuScreen: React.FC<MenuScreenProps> = ({
 
           <button type="button" className="icon-pill-btn" onClick={onOpenCards}>
             <Layers size={16} />
-            <span>Cartas ({questions.length})</span>
+            <span>Cartas ({totalCardsCount})</span>
           </button>
 
           <button
@@ -349,6 +357,29 @@ export const MenuScreen: React.FC<MenuScreenProps> = ({
               );
             })}
           </div>
+
+          {selectedThemes.includes(ENGLISH_THEME_ID) && (
+            <div className="english-year-row">
+              <span className="config-label">
+                {THEME_META[ENGLISH_THEME_ID].emoji} Inglês — Ano escolar:
+              </span>
+              <div className="segmented-btns">
+                {([1, 2, 'todos'] as EnglishYearFilter[]).map((y) => (
+                  <button
+                    key={String(y)}
+                    type="button"
+                    className={englishYear === y ? 'active' : ''}
+                    onClick={() => {
+                      onEnglishYearChange(y);
+                      soundEngine.playStep(1);
+                    }}
+                  >
+                    {y === 'todos' ? 'Ambos' : `${y}º Ano`}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
         {/* 3 Modos Oficiais: TABULEIRO, DESCUBRA-ME e X1 */}

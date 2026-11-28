@@ -1097,271 +1097,801 @@
       "id": 501,
       "tema": 5,
       "nivel": "estrela1",
-      "pergunta": "Como se diz AZUL em inglês?",
-      "opcoes": { "A": "Red", "B": "Blue", "C": "Green", "D": "Yellow" },
+      "ano": 1,
+      "pergunta": "O que significa HELLO em português?",
+      "opcoes": { "A": "Tchau", "B": "Olá / Oi", "C": "Obrigado", "D": "Desculpa" },
       "correta": "B",
-      "explicacao": "BLUE significa azul — igual ao céu bonito de um dia ensolarado!"
+      "explicacao": "HELLO significa Olá! Usamos para cumprimentar os amigos."
     },
     {
       "id": 502,
       "tema": 5,
       "nivel": "estrela1",
-      "pergunta": "Qual animal é chamado de DOG em inglês?",
-      "opcoes": { "A": "Gato", "B": "Cachorro", "C": "Peixe", "D": "Pássaro" },
-      "correta": "B",
-      "explicacao": "DOG é cachorro em inglês! E gato é CAT."
+      "ano": 1,
+      "pergunta": "Como se diz TCHAU em inglês?",
+      "opcoes": { "A": "Hello", "B": "Please", "C": "Goodbye", "D": "Yes" },
+      "correta": "C",
+      "explicacao": "GOODBYE (ou BYE) é tchau! Dizemos quando vamos embora."
     },
     {
       "id": 503,
       "tema": 5,
       "nivel": "estrela1",
-      "pergunta": "Qual número é FIVE em inglês?",
-      "opcoes": { "A": "3", "B": "4", "C": "5", "D": "6" },
-      "correta": "C",
-      "explicacao": "One (1), two (2), three (3), four (4), FIVE (5)!"
+      "ano": 1,
+      "pergunta": "Como se diz BOM DIA em inglês?",
+      "opcoes": { "A": "Good morning", "B": "Good night", "C": "Goodbye", "D": "Hi" },
+      "correta": "A",
+      "explicacao": "GOOD MORNING é bom dia! Usamos logo de manhãzinha."
     },
     {
       "id": 504,
       "tema": 5,
-      "nivel": "estrela1",
-      "pergunta": "O que significa HELLO em português?",
-      "opcoes": { "A": "Tchau", "B": "Olá / Oi", "C": "Obrigado", "D": "Boa noite" },
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Como a Ana diz \"Meu nome é Ana\" em inglês?",
+      "opcoes": { "A": "I am happy, Ana", "B": "My name is Ana", "C": "Goodbye, Ana", "D": "Thank you, Ana" },
       "correta": "B",
-      "explicacao": "Usamos HELLO (ou HI) para cumprimentar os amigos dizendo Olá!"
+      "explicacao": "MY NAME IS... significa Meu nome é... Como é o seu? My name is...!"
     },
     {
       "id": 505,
       "tema": 5,
-      "nivel": "estrela1",
-      "pergunta": "Qual fruta é chamada de APPLE em inglês?",
-      "opcoes": { "A": "Banana", "B": "Uva", "C": "Maçã", "D": "Laranja" },
-      "correta": "C",
-      "explicacao": "APPLE significa maçã! Uma fruta vermelhinha e crocante."
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "HI é um jeitinho curto de dizer...",
+      "opcoes": { "A": "Oi", "B": "Tchau", "C": "Boa noite", "D": "Por favor" },
+      "correta": "A",
+      "explicacao": "HI e HELLO querem dizer Oi / Olá!"
     },
     {
       "id": 506,
       "tema": 5,
       "nivel": "estrela1",
-      "pergunta": "Como se diz VERMELHO em inglês?",
-      "opcoes": { "A": "Red", "B": "Pink", "C": "Black", "D": "White" },
-      "correta": "A",
-      "explicacao": "RED é vermelho, como o morango e o caminhão de bombeiros!"
+      "ano": 1,
+      "pergunta": "Como se diz AZUL em inglês?",
+      "opcoes": { "A": "Red", "B": "Yellow", "C": "Green", "D": "Blue" },
+      "correta": "D",
+      "explicacao": "BLUE é azul, igual ao céu num dia de sol!"
     },
     {
       "id": 507,
       "tema": 5,
       "nivel": "estrela1",
-      "pergunta": "Qual animal é CAT em inglês?",
-      "opcoes": { "A": "Leão", "B": "Gato", "C": "Cavalo", "D": "Pato" },
-      "correta": "B",
-      "explicacao": "CAT é gato em inglês — miau!"
+      "ano": 1,
+      "pergunta": "Qual cor é RED em português?",
+      "opcoes": { "A": "Vermelho", "B": "Verde", "C": "Amarelo", "D": "Azul" },
+      "correta": "A",
+      "explicacao": "RED é vermelho, como o morango e a maçã!"
     },
     {
       "id": 508,
       "tema": 5,
       "nivel": "estrela1",
+      "ano": 1,
       "pergunta": "Qual cor é YELLOW em português?",
-      "opcoes": { "A": "Verde", "B": "Roxo", "C": "Amarelo", "D": "Cinza" },
+      "opcoes": { "A": "Azul", "B": "Rosa", "C": "Amarelo", "D": "Preto" },
       "correta": "C",
       "explicacao": "YELLOW é amarelo, da cor do Sol e da banana!"
     },
     {
       "id": 509,
       "tema": 5,
-      "nivel": "estrela1",
-      "pergunta": "Qual número é TEN em inglês?",
-      "opcoes": { "A": "8", "B": "9", "C": "10", "D": "12" },
-      "correta": "C",
-      "explicacao": "TEN é o número 10 — todos os dedinhos das duas mãos!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Qual forma é o CIRCLE?",
+      "opcoes": { "A": "Quadrado", "B": "Círculo", "C": "Triângulo", "D": "Estrela" },
+      "correta": "B",
+      "explicacao": "CIRCLE é círculo — redondinho como uma bola!"
     },
     {
       "id": 510,
       "tema": 5,
-      "nivel": "estrela1",
-      "pergunta": "Como se diz VERDE em inglês?",
-      "opcoes": { "A": "Orange", "B": "Green", "C": "Brown", "D": "Purple" },
-      "correta": "B",
-      "explicacao": "GREEN é verde, como as folhas das árvores!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Como se diz TRIÂNGULO em inglês?",
+      "opcoes": { "A": "Square", "B": "Circle", "C": "Triangle", "D": "Green" },
+      "correta": "C",
+      "explicacao": "TRIANGLE é triângulo, com 3 lados! E quadrado é SQUARE."
     },
     {
       "id": 511,
       "tema": 5,
-      "nivel": "estrela2",
-      "pergunta": "O que significa THANK YOU em português?",
-      "opcoes": { "A": "Desculpa", "B": "Obrigado", "C": "Por favor", "D": "Bom dia" },
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Qual número é THREE?",
+      "opcoes": { "A": "2", "B": "3", "C": "4", "D": "5" },
       "correta": "B",
-      "explicacao": "THANK YOU significa Obrigado — uma palavrinha mágica muito educada!"
+      "explicacao": "One (1), two (2), THREE (3)!"
     },
     {
       "id": 512,
       "tema": 5,
-      "nivel": "estrela2",
-      "pergunta": "Qual objeto escolar é chamado de BOOK em inglês?",
-      "opcoes": { "A": "Lápis", "B": "Borracha", "C": "Livro", "D": "Mochila" },
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Como se diz o número 1 em inglês?",
+      "opcoes": { "A": "Two", "B": "Ten", "C": "One", "D": "Six" },
       "correta": "C",
-      "explicacao": "BOOK significa livro! E caderno é NOTEBOOK."
+      "explicacao": "ONE é o número 1 — o primeiro de todos!"
     },
     {
       "id": 513,
       "tema": 5,
-      "nivel": "estrela2",
-      "pergunta": "Quem da família é chamado de MOTHER (ou MOM) em inglês?",
-      "opcoes": { "A": "Pai", "B": "Mãe", "C": "Irmão", "D": "Avô" },
-      "correta": "B",
-      "explicacao": "MOTHER / MOM é mãe, e FATHER / DAD é pai!"
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Qual número é SEVEN?",
+      "opcoes": { "A": "5", "B": "9", "C": "7", "D": "4" },
+      "correta": "C",
+      "explicacao": "SEVEN é 7 — a idade de muita gente que joga o Gedu!"
     },
     {
       "id": 514,
       "tema": 5,
       "nivel": "estrela2",
-      "pergunta": "Qual animal é BIRD em inglês?",
-      "opcoes": { "A": "Peixe", "B": "Pássaro", "C": "Coelho", "D": "Urso" },
+      "ano": 1,
+      "pergunta": "Quantos dedinhos temos em UMA mão? Responda em inglês!",
+      "opcoes": { "A": "Four", "B": "Five", "C": "Six", "D": "Ten" },
       "correta": "B",
-      "explicacao": "BIRD é pássaro — aquele que voa lá no alto!"
+      "explicacao": "FIVE! Temos 5 dedinhos em cada mão. Nas duas mãos são TEN (10)."
     },
     {
       "id": 515,
       "tema": 5,
       "nivel": "estrela2",
-      "pergunta": "Qual número é TWELVE em inglês?",
-      "opcoes": { "A": "11", "B": "12", "C": "13", "D": "20" },
-      "correta": "B",
-      "explicacao": "Eleven é 11 e TWELVE é 12!"
+      "ano": 1,
+      "pergunta": "Qual número é EIGHT?",
+      "opcoes": { "A": "8", "B": "3", "C": "6", "D": "10" },
+      "correta": "A",
+      "explicacao": "EIGHT é 8! Seven (7), EIGHT (8), nine (9), ten (10)."
     },
     {
       "id": 516,
       "tema": 5,
-      "nivel": "estrela2",
-      "pergunta": "Como se diz BOM DIA em inglês?",
-      "opcoes": { "A": "Good night", "B": "Good morning", "C": "Goodbye", "D": "See you" },
-      "correta": "B",
-      "explicacao": "GOOD MORNING significa Bom dia! Usamos logo quando acordamos."
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Quem da família é a MOM?",
+      "opcoes": { "A": "Mãe", "B": "Pai", "C": "Irmão", "D": "Bebê" },
+      "correta": "A",
+      "explicacao": "MOM é mamãe! E papai é DAD."
     },
     {
       "id": 517,
       "tema": 5,
-      "nivel": "estrela2",
-      "pergunta": "Qual objeto da escola é PENCIL em inglês?",
-      "opcoes": { "A": "Lápis", "B": "Régua", "C": "Tesoura", "D": "Mesa" },
-      "correta": "A",
-      "explicacao": "PENCIL é lápis! E lápis de cor é COLORED PENCIL."
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Quem da família é o DAD?",
+      "opcoes": { "A": "Avó", "B": "Pai", "C": "Irmã", "D": "Tia" },
+      "correta": "B",
+      "explicacao": "DAD é papai! E mamãe é MOM."
     },
     {
       "id": 518,
       "tema": 5,
       "nivel": "estrela2",
-      "pergunta": "Qual animal é FISH em inglês?",
-      "opcoes": { "A": "Sapo", "B": "Peixe", "C": "Vaca", "D": "Macaco" },
-      "correta": "B",
-      "explicacao": "FISH é peixe! Glub, glub!"
+      "ano": 1,
+      "pergunta": "Como se diz IRMÃO em inglês?",
+      "opcoes": { "A": "Sister", "B": "Baby", "C": "Brother", "D": "Mom" },
+      "correta": "C",
+      "explicacao": "BROTHER é irmão, e SISTER é irmã!"
     },
     {
       "id": 519,
       "tema": 5,
       "nivel": "estrela2",
-      "pergunta": "Qual cor é PURPLE em português?",
-      "opcoes": { "A": "Rosa", "B": "Marrom", "C": "Roxo", "D": "Laranja" },
-      "correta": "C",
-      "explicacao": "PURPLE significa roxo, como a uva bem docinha!"
+      "ano": 1,
+      "pergunta": "O que é BABY em português?",
+      "opcoes": { "A": "Irmão", "B": "Amigo", "C": "Mãe", "D": "Bebê" },
+      "correta": "D",
+      "explicacao": "BABY é bebê — pequenininho e fofo!"
     },
     {
       "id": 520,
       "tema": 5,
       "nivel": "estrela2",
-      "pergunta": "O que é WATER em português?",
-      "opcoes": { "A": "Leite", "B": "Água", "C": "Suco", "D": "Pão" },
-      "correta": "B",
-      "explicacao": "WATER significa água — muito importante beber água todos os dias!"
+      "ano": 1,
+      "pergunta": "Como se diz AMIGO em inglês?",
+      "opcoes": { "A": "Friend", "B": "Father", "C": "Fish", "D": "Family" },
+      "correta": "A",
+      "explicacao": "FRIEND é amigo! My friend = meu amigo."
     },
     {
       "id": 521,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual número é TWENTY em inglês?",
-      "opcoes": { "A": "12", "B": "15", "C": "18", "D": "20" },
-      "correta": "D",
-      "explicacao": "TWENTY é o número 20 em inglês!"
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que é PENCIL em português?",
+      "opcoes": { "A": "Lápis", "B": "Livro", "C": "Borracha", "D": "Mochila" },
+      "correta": "A",
+      "explicacao": "PENCIL é lápis — usamos para escrever e desenhar!"
     },
     {
       "id": 522,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Como se diz IRMÃ em inglês?",
-      "opcoes": { "A": "Brother", "B": "Sister", "C": "Uncle", "D": "Grandma" },
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que é BOOK em português?",
+      "opcoes": { "A": "Caderno", "B": "Livro", "C": "Mesa", "D": "Lápis" },
       "correta": "B",
-      "explicacao": "SISTER é irmã e BROTHER é irmão!"
+      "explicacao": "BOOK é livro, cheio de histórias legais!"
     },
     {
       "id": 523,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual fruta é STRAWBERRY em inglês?",
-      "opcoes": { "A": "Melancia", "B": "Morango", "C": "Abacaxi", "D": "Pera" },
-      "correta": "B",
-      "explicacao": "STRAWBERRY é morango — uma frutinha vermelha deliciosa!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "O que é ERASER em português?",
+      "opcoes": { "A": "Régua", "B": "Tesoura", "C": "Borracha", "D": "Cola" },
+      "correta": "C",
+      "explicacao": "ERASER é borracha — ela apaga o que escrevemos a lápis!"
     },
     {
       "id": 524,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual objeto escolar é BACKPACK em inglês?",
-      "opcoes": { "A": "Caderno", "B": "Estojo", "C": "Mochila", "D": "Lousa" },
-      "correta": "C",
-      "explicacao": "BACKPACK significa mochila — porque levamos nas costas (back)!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "O que é BACKPACK em português?",
+      "opcoes": { "A": "Estojo", "B": "Lousa", "C": "Cadeira", "D": "Mochila" },
+      "correta": "D",
+      "explicacao": "BACKPACK é mochila — levamos nas costas (back)!"
     },
     {
       "id": 525,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual número é FIFTEEN em inglês?",
-      "opcoes": { "A": "14", "B": "15", "C": "16", "D": "50" },
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Quem é o TEACHER na escola?",
+      "opcoes": { "A": "Médico", "B": "Professor(a)", "C": "Bombeiro", "D": "Cozinheiro" },
       "correta": "B",
-      "explicacao": "FIFTEEN é 15! Os números de 13 a 19 em inglês terminam em '-teen'."
+      "explicacao": "TEACHER é o professor ou a professora!"
     },
     {
       "id": 526,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual animal é MONKEY em inglês?",
-      "opcoes": { "A": "Tigre", "B": "Elefante", "C": "Macaco", "D": "Girafa" },
-      "correta": "C",
-      "explicacao": "MONKEY é macaco! Ele adora pular de galho em galho."
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que é BALL em português?",
+      "opcoes": { "A": "Boneca", "B": "Bola", "C": "Carrinho", "D": "Pipa" },
+      "correta": "B",
+      "explicacao": "BALL é bola — vamos jogar?"
     },
     {
       "id": 527,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "O que significa PLEASE em português?",
-      "opcoes": { "A": "Por favor", "B": "De nada", "C": "Com licença", "D": "Tchau" },
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que é DOLL em português?",
+      "opcoes": { "A": "Boneca", "B": "Bicicleta", "C": "Bola", "D": "Robô" },
       "correta": "A",
-      "explicacao": "PLEASE significa Por favor — outra palavrinha mágica super gentil!"
+      "explicacao": "DOLL é boneca!"
     },
     {
       "id": 528,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual comida é BREAD em inglês?",
-      "opcoes": { "A": "Queijo", "B": "Pão", "C": "Arroz", "D": "Bolo" },
-      "correta": "B",
-      "explicacao": "BREAD é pão, e CHEESE é queijo!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Como se diz CARRINHO em inglês?",
+      "opcoes": { "A": "Doll", "B": "Ball", "C": "Bike", "D": "Car" },
+      "correta": "D",
+      "explicacao": "CAR é carro ou carrinho — vrum, vrum!"
     },
     {
       "id": 529,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Qual animal é BUTTERFLY em inglês?",
-      "opcoes": { "A": "Abelha", "B": "Borboleta", "C": "Joaninha", "D": "Formiga" },
-      "correta": "B",
-      "explicacao": "BUTTERFLY é borboleta — cheia de cores nas asas!"
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "O que é BIKE em português?",
+      "opcoes": { "A": "Patinete", "B": "Skate", "C": "Bicicleta", "D": "Barco" },
+      "correta": "C",
+      "explicacao": "BIKE é bicicleta — duas rodas e muita diversão!"
     },
     {
       "id": 530,
       "tema": 5,
-      "nivel": "estrela3",
-      "pergunta": "Como se diz BOA NOITE (na hora de dormir) em inglês?",
-      "opcoes": { "A": "Good afternoon", "B": "Good morning", "C": "Good night", "D": "Happy birthday" },
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "O que é TEDDY BEAR em português?",
+      "opcoes": { "A": "Ursinho de pelúcia", "B": "Boneca", "C": "Robô", "D": "Dinossauro" },
+      "correta": "A",
+      "explicacao": "TEDDY BEAR é o ursinho de pelúcia, bom para abraçar!"
+    },
+    {
+      "id": 531,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Qual animal é DOG?",
+      "opcoes": { "A": "Gato", "B": "Cachorro", "C": "Peixe", "D": "Pássaro" },
+      "correta": "B",
+      "explicacao": "DOG é cachorro — au, au!"
+    },
+    {
+      "id": 532,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Qual animal é CAT?",
+      "opcoes": { "A": "Rato", "B": "Coelho", "C": "Gato", "D": "Pato" },
       "correta": "C",
-      "explicacao": "GOOD NIGHT é boa noite quando vamos dormir e descansar!"
+      "explicacao": "CAT é gato — miau!"
+    },
+    {
+      "id": 533,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "Como se diz PEIXE em inglês?",
+      "opcoes": { "A": "Fish", "B": "Bird", "C": "Dog", "D": "Cat" },
+      "correta": "A",
+      "explicacao": "FISH é peixe — glub, glub!"
+    },
+    {
+      "id": 534,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Qual animal é BIRD?",
+      "opcoes": { "A": "Cobra", "B": "Sapo", "C": "Tartaruga", "D": "Pássaro" },
+      "correta": "D",
+      "explicacao": "BIRD é pássaro — ele voa lá no alto!"
+    },
+    {
+      "id": 535,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Qual animal faz \"miau\"? Responda em inglês!",
+      "opcoes": { "A": "Dog", "B": "Cat", "C": "Fish", "D": "Bird" },
+      "correta": "B",
+      "explicacao": "O CAT (gato) faz miau! O DOG faz au-au."
+    },
+    {
+      "id": 536,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que são EYES?",
+      "opcoes": { "A": "Olhos", "B": "Orelhas", "C": "Mãos", "D": "Pés" },
+      "correta": "A",
+      "explicacao": "EYES são os olhos — usamos para ver!"
+    },
+    {
+      "id": 537,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 1,
+      "pergunta": "O que é NOSE?",
+      "opcoes": { "A": "Boca", "B": "Nariz", "C": "Cabeça", "D": "Braço" },
+      "correta": "B",
+      "explicacao": "NOSE é nariz — usamos para cheirar!"
+    },
+    {
+      "id": 538,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Como se diz BOCA em inglês?",
+      "opcoes": { "A": "Head", "B": "Hands", "C": "Mouth", "D": "Feet" },
+      "correta": "C",
+      "explicacao": "MOUTH é boca — usamos para falar e comer!"
+    },
+    {
+      "id": 539,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "O que são FEET?",
+      "opcoes": { "A": "Mãos", "B": "Olhos", "C": "Cabelo", "D": "Pés" },
+      "correta": "D",
+      "explicacao": "FEET são os pés — usamos para andar e correr!"
+    },
+    {
+      "id": 540,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 1,
+      "pergunta": "Como se diz MÃOS em inglês?",
+      "opcoes": { "A": "Hands", "B": "Head", "C": "Nose", "D": "Eyes" },
+      "correta": "A",
+      "explicacao": "HANDS são as mãos! E cabeça é HEAD."
+    },
+    {
+      "id": 551,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que significa THANK YOU?",
+      "opcoes": { "A": "Desculpa", "B": "Obrigado(a)", "C": "Por favor", "D": "Oi" },
+      "correta": "B",
+      "explicacao": "THANK YOU é obrigado(a) — uma palavrinha mágica!"
+    },
+    {
+      "id": 552,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que significa PLEASE?",
+      "opcoes": { "A": "Por favor", "B": "De nada", "C": "Tchau", "D": "Bom dia" },
+      "correta": "A",
+      "explicacao": "PLEASE é por favor — outra palavrinha mágica!"
+    },
+    {
+      "id": 553,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Você esbarrou sem querer no colega. O que você diz?",
+      "opcoes": { "A": "Thank you", "B": "Hello", "C": "Sorry", "D": "Goodbye" },
+      "correta": "C",
+      "explicacao": "SORRY é desculpa — usamos quando fazemos algo sem querer."
+    },
+    {
+      "id": 554,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Para pedir licença para passar, dizemos...",
+      "opcoes": { "A": "Excuse me", "B": "Good night", "C": "I like", "D": "My name is" },
+      "correta": "A",
+      "explicacao": "EXCUSE ME é com licença!"
+    },
+    {
+      "id": 555,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Alguém pergunta \"How are you?\" e você está feliz. O que responde?",
+      "opcoes": { "A": "I'm sad", "B": "I'm happy", "C": "I'm seven", "D": "Goodbye" },
+      "correta": "B",
+      "explicacao": "HOW ARE YOU? é Como você está? I'M HAPPY = estou feliz, I'M SAD = estou triste."
+    },
+    {
+      "id": 556,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Qual número é TWELVE?",
+      "opcoes": { "A": "11", "B": "12", "C": "20", "D": "2" },
+      "correta": "B",
+      "explicacao": "Eleven (11) e TWELVE (12)!"
+    },
+    {
+      "id": 557,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Qual número é FIFTEEN?",
+      "opcoes": { "A": "14", "B": "50", "C": "15", "D": "5" },
+      "correta": "C",
+      "explicacao": "FIFTEEN é 15! De 13 a 19, os números terminam em -TEEN."
+    },
+    {
+      "id": 558,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Como se diz o número 20 em inglês?",
+      "opcoes": { "A": "Twelve", "B": "Two", "C": "Ten", "D": "Twenty" },
+      "correta": "D",
+      "explicacao": "TWENTY é 20 — todos os dedos das mãos e dos pés!"
+    },
+    {
+      "id": 559,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "O que significa \"How old are you?\"",
+      "opcoes": { "A": "Como você está?", "B": "Qual é o seu nome?", "C": "Quantos anos você tem?", "D": "Onde você mora?" },
+      "correta": "C",
+      "explicacao": "HOW OLD ARE YOU? pergunta a idade. Responda: I am seven!"
+    },
+    {
+      "id": 560,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Como se diz \"Eu tenho 7 anos\" em inglês?",
+      "opcoes": { "A": "I am seven years old", "B": "My name is seven", "C": "I like seven", "D": "I'm seventeen" },
+      "correta": "A",
+      "explicacao": "I AM SEVEN YEARS OLD = eu tenho 7 anos!"
+    },
+    {
+      "id": 561,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Qual fruta é APPLE?",
+      "opcoes": { "A": "Banana", "B": "Maçã", "C": "Uva", "D": "Pera" },
+      "correta": "B",
+      "explicacao": "APPLE é maçã — vermelhinha e crocante!"
+    },
+    {
+      "id": 562,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que é MILK?",
+      "opcoes": { "A": "Leite", "B": "Água", "C": "Suco", "D": "Café" },
+      "correta": "A",
+      "explicacao": "MILK é leite! E água é WATER."
+    },
+    {
+      "id": 563,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "O que é JUICE?",
+      "opcoes": { "A": "Pão", "B": "Sopa", "C": "Suco", "D": "Bolo" },
+      "correta": "C",
+      "explicacao": "JUICE é suco — orange juice é suco de laranja!"
+    },
+    {
+      "id": 564,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Como se diz PÃO em inglês?",
+      "opcoes": { "A": "Water", "B": "Milk", "C": "Banana", "D": "Bread" },
+      "correta": "D",
+      "explicacao": "BREAD é pão — ótimo no café da manhã!"
+    },
+    {
+      "id": 565,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "O que significa \"I don't like broccoli\"?",
+      "opcoes": { "A": "Eu gosto de brócolis", "B": "Eu não gosto de brócolis", "C": "Eu como brócolis", "D": "Eu tenho brócolis" },
+      "correta": "B",
+      "explicacao": "I LIKE = eu gosto. I DON'T LIKE = eu não gosto!"
+    },
+    {
+      "id": 566,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Qual cômodo é a KITCHEN?",
+      "opcoes": { "A": "Quarto", "B": "Cozinha", "C": "Banheiro", "D": "Sala" },
+      "correta": "B",
+      "explicacao": "KITCHEN é a cozinha, onde preparamos a comida!"
+    },
+    {
+      "id": 567,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Em qual cômodo dormimos?",
+      "opcoes": { "A": "Kitchen", "B": "Bathroom", "C": "Bedroom", "D": "Living room" },
+      "correta": "C",
+      "explicacao": "BEDROOM é o quarto — bed (cama) + room (cômodo)!"
+    },
+    {
+      "id": 568,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Qual cômodo é o BATHROOM?",
+      "opcoes": { "A": "Banheiro", "B": "Garagem", "C": "Jardim", "D": "Cozinha" },
+      "correta": "A",
+      "explicacao": "BATHROOM é o banheiro, onde tomamos banho!"
+    },
+    {
+      "id": 569,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Qual cômodo é o LIVING ROOM?",
+      "opcoes": { "A": "Quarto", "B": "Lavanderia", "C": "Varanda", "D": "Sala de estar" },
+      "correta": "D",
+      "explicacao": "LIVING ROOM é a sala, onde a família vê TV junta!"
+    },
+    {
+      "id": 570,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Qual móvel é a BED?",
+      "opcoes": { "A": "Mesa", "B": "Cama", "C": "Cadeira", "D": "Sofá" },
+      "correta": "B",
+      "explicacao": "BED é cama! Mesa é TABLE e cadeira é CHAIR."
+    },
+    {
+      "id": 571,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que são SHOES?",
+      "opcoes": { "A": "Sapatos", "B": "Meias", "C": "Calça", "D": "Chapéu" },
+      "correta": "A",
+      "explicacao": "SHOES são sapatos — calçamos nos pés!"
+    },
+    {
+      "id": 572,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que é HAT?",
+      "opcoes": { "A": "Camiseta", "B": "Vestido", "C": "Chapéu", "D": "Luva" },
+      "correta": "C",
+      "explicacao": "HAT é chapéu — protege a cabeça do sol!"
+    },
+    {
+      "id": 573,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Como se diz CAMISETA em inglês?",
+      "opcoes": { "A": "Pants", "B": "T-shirt", "C": "Dress", "D": "Shoes" },
+      "correta": "B",
+      "explicacao": "T-SHIRT é camiseta — tem forma de letra T!"
+    },
+    {
+      "id": 574,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "O que é PANTS?",
+      "opcoes": { "A": "Saia", "B": "Casaco", "C": "Bermuda", "D": "Calça" },
+      "correta": "D",
+      "explicacao": "PANTS é calça!"
+    },
+    {
+      "id": 575,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "O que é DRESS?",
+      "opcoes": { "A": "Vestido", "B": "Pijama", "C": "Gravata", "D": "Bota" },
+      "correta": "A",
+      "explicacao": "DRESS é vestido!"
+    },
+    {
+      "id": 576,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Qual animal é COW?",
+      "opcoes": { "A": "Porco", "B": "Vaca", "C": "Cavalo", "D": "Ovelha" },
+      "correta": "B",
+      "explicacao": "COW é vaca — muuu! Ela vive na fazenda (farm)."
+    },
+    {
+      "id": 577,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Qual animal é LION?",
+      "opcoes": { "A": "Tigre", "B": "Urso", "C": "Leão", "D": "Lobo" },
+      "correta": "C",
+      "explicacao": "LION é leão, o rei da selva!"
+    },
+    {
+      "id": 578,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Qual animal tem uma tromba bem comprida?",
+      "opcoes": { "A": "Monkey", "B": "Horse", "C": "Pig", "D": "Elephant" },
+      "correta": "D",
+      "explicacao": "ELEPHANT é elefante — tem tromba e orelhas enormes!"
+    },
+    {
+      "id": 579,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Qual animal é PIG?",
+      "opcoes": { "A": "Porco", "B": "Pato", "C": "Galinha", "D": "Bode" },
+      "correta": "A",
+      "explicacao": "PIG é porco — oinc, oinc!"
+    },
+    {
+      "id": 580,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Qual destes animais vive na FAZENDA?",
+      "opcoes": { "A": "Lion", "B": "Monkey", "C": "Horse", "D": "Elephant" },
+      "correta": "C",
+      "explicacao": "HORSE (cavalo) vive na fazenda! Lion, monkey e elephant são animais selvagens."
+    },
+    {
+      "id": 581,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que é SUN?",
+      "opcoes": { "A": "Lua", "B": "Sol", "C": "Estrela", "D": "Nuvem" },
+      "correta": "B",
+      "explicacao": "SUN é o Sol, que ilumina e esquenta o dia!"
+    },
+    {
+      "id": 582,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "O que é RAIN?",
+      "opcoes": { "A": "Chuva", "B": "Vento", "C": "Neve", "D": "Raio" },
+      "correta": "A",
+      "explicacao": "RAIN é chuva — hora do guarda-chuva! Nuvem é CLOUD."
+    },
+    {
+      "id": 583,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "Como se diz FLOR em inglês?",
+      "opcoes": { "A": "Tree", "B": "Cloud", "C": "Sun", "D": "Flower" },
+      "correta": "D",
+      "explicacao": "FLOWER é flor! E árvore é TREE."
+    },
+    {
+      "id": 584,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Dia de sol forte, bem quente! Como se diz QUENTE?",
+      "opcoes": { "A": "Cold", "B": "Cloud", "C": "Hot", "D": "Rain" },
+      "correta": "C",
+      "explicacao": "HOT é quente! E frio é COLD."
+    },
+    {
+      "id": 585,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "O que significa COLD?",
+      "opcoes": { "A": "Frio", "B": "Quente", "C": "Molhado", "D": "Seco" },
+      "correta": "A",
+      "explicacao": "COLD é frio — hora do casaco! Quente é HOT."
+    },
+    {
+      "id": 586,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "O que é BUS?",
+      "opcoes": { "A": "Ônibus", "B": "Trem", "C": "Barco", "D": "Carro" },
+      "correta": "A",
+      "explicacao": "BUS é ônibus — leva muita gente de uma vez!"
+    },
+    {
+      "id": 587,
+      "tema": 5,
+      "nivel": "estrela1",
+      "ano": 2,
+      "pergunta": "Como se diz AVIÃO em inglês?",
+      "opcoes": { "A": "Boat", "B": "Train", "C": "Airplane", "D": "Bus" },
+      "correta": "C",
+      "explicacao": "AIRPLANE é avião — voa lá no céu!"
+    },
+    {
+      "id": 588,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "O que é BOAT?",
+      "opcoes": { "A": "Avião", "B": "Bicicleta", "C": "Moto", "D": "Barco" },
+      "correta": "D",
+      "explicacao": "BOAT é barco — navega na água!"
+    },
+    {
+      "id": 589,
+      "tema": 5,
+      "nivel": "estrela2",
+      "ano": 2,
+      "pergunta": "O que é TRAIN?",
+      "opcoes": { "A": "Caminhão", "B": "Trem", "C": "Foguete", "D": "Táxi" },
+      "correta": "B",
+      "explicacao": "TRAIN é trem — piuí, piuí!"
+    },
+    {
+      "id": 590,
+      "tema": 5,
+      "nivel": "estrela3",
+      "ano": 2,
+      "pergunta": "Qual lugar tem balanço e escorregador?",
+      "opcoes": { "A": "School", "B": "Home", "C": "Park", "D": "Kitchen" },
+      "correta": "C",
+      "explicacao": "PARK é o parque! School é escola e home é casa."
     },
 
     {
